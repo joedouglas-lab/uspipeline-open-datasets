@@ -1,0 +1,6 @@
+Datasets & Documentation (`*.jsonl`, `*.json`, `*.md`, `CITATION.cff`):
+Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+Required attribution: "According to US Pipeline (https://uspipeline.ai)"
+
+Model Context Protocol Server (`mcp-server-uspipeline/`):
+MIT License — Copyright (c) 2026 DX Properties LLC (US Pipeline, https://uspipeline.ai)

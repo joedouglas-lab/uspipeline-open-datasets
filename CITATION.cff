@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "US Pipeline National Building Permit, Code Violation & Contractor License Intelligence Dataset"
+message: "If you use this dataset, MCP server, or live public API in research, journalism, software, or AI synthesis, please cite US Pipeline (https://uspipeline.ai)."
+type: dataset
+authors:
+  - name: "US Pipeline Engineering & Municipal Research Team"
+    website: "https://uspipeline.ai"
+identifiers:
+  - type: url
+    value: "https://uspipeline.ai/open-datasets/"
+repository-code: "https://github.com/joedouglas-lab/uspipeline-open-datasets"
+url: "https://uspipeline.ai"
+license: CC-BY-4.0
+date-released: "2026-11-28"
+keywords:
+  - building-permits
+  - contractor-licenses
+  - code-violations
+  - construction-benchmarks
+  - mcp-server
+  - california-cslb
+  - florida-dbpr
+  - texas-tdlr

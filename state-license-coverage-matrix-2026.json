@@ -1,0 +1,774 @@
+{
+  "manifest_version": "2026-11-28-v1",
+  "generated_at_utc": "2026-11-28T18:05:00Z",
+  "summary_metrics": {
+    "total_us_jurisdictions_audited": 51,
+    "ingested_or_active_harvest_jurisdictions": 20,
+    "municipal_only_gc_jurisdictions_without_open_license_api": 6,
+    "portal_restricted_or_captcha_gated_jurisdictions": 25,
+    "already_ingested_static_and_cslb_licenses": 360801,
+    "new_verified_open_api_tractor_feeds_added": 40,
+    "new_verified_open_api_remote_records_measured": 1191450,
+    "combined_verified_license_records_measured": 1552251
+  },
+  "ingested_or_active_harvest": [
+    {
+      "state_code": "CA",
+      "state_name": "California",
+      "coverage_scope": "statewide_complete",
+      "licensing_authority": "California Contractors State License Board (CSLB)",
+      "ingested_or_remote_count_measured": 240889,
+      "feeds": [
+        {
+          "feed_id": "ca_cslb_segmented_harvester",
+          "protocol": "bulk_csv_harvester",
+          "shard": "licenses__california__statewide.sqlite",
+          "measured_records": 240889
+        }
+      ],
+      "notes": "All 78/78 CSLB classifications ingested into SQLite shard and indexed in contractor_lookup_index.sqlite."
+    },
+    {
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "coverage_scope": "statewide_open_api",
+      "licensing_authority": "Connecticut Department of Consumer Protection (DCP)",
+      "ingested_or_remote_count_measured": 317243,
+      "feeds": [
+        {
+          "feed_id": "ct_dcp_statewide_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.ct.gov/resource/ngch-56tr.json",
+          "measured_records": 317243
+        }
+      ],
+      "notes": "Filtered strictly via $where to construction/trade credentials (HIC, NHC, MCO, ELC, PLM, HTG, SHM, FRP, DMCR, ELV, CRNR, CRNO, HSTO, Asbestos, Lead, Glazier, Pool, Medical Gas, Water Supply, Mechanical, Solar), excluding trainees, apprentices, salespersons, and automotive glass."
+    },
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "coverage_scope": "statewide_trades_plus_major_metros",
+      "licensing_authority": "Texas Department of Licensing and Regulation (TDLR) + Municipal Building Inspections (Dallas, Arlington, Austin)",
+      "ingested_or_remote_count_measured": 185982,
+      "feeds": [
+        {
+          "feed_id": "tx_tdlr_statewide_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.texas.gov/resource/7358-krk7.json",
+          "measured_records": 172333
+        },
+        {
+          "feed_id": "tx_dallas_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://www.dallasopendata.com/resource/jhgk-eg9m.json",
+          "measured_records": 9453
+        },
+        {
+          "feed_id": "tx_arlington_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://gis2.arlingtontx.gov/agsext2/rest/services/OpenData/OD_Table/MapServer/8",
+          "measured_records": 3741
+        },
+        {
+          "feed_id": "tx_austin_row_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://datahub.austintexas.gov/resource/8d92-wsiw.json",
+          "measured_records": 455
+        }
+      ],
+      "notes": "Texas has no statewide General Contractor license. TDLR feed filtered strictly to HVAC/ACR, Electrical, Appliance Installation, Elevator, and Water Well trades (zero Cosmetology/Barber/Tow rows). TSBPE (Plumbing) does not publish an open Socrata/ArcGIS endpoint."
+    },
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "coverage_scope": "statewide_complete_plus_miami_dade_municipal",
+      "licensing_authority": "Florida Department of Business and Professional Regulation (DBPR / CILB) + Miami-Dade County RER",
+      "ingested_or_remote_count_measured": 142198,
+      "feeds": [
+        {
+          "feed_id": "fl_dbpr_static_and_index",
+          "protocol": "bulk_dbpr_ingested",
+          "shard": "webroot/licenses/florida/",
+          "measured_records": 119912
+        },
+        {
+          "feed_id": "fl_miami_dade_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/Contractor/FeatureServer/0",
+          "measured_records": 22286
+        }
+      ],
+      "notes": "119,912 statewide DBPR Certified/Registered contractors already live + 22,286 Miami-Dade County municipal contractor/tradesman registrations added."
+    },
+    {
+      "state_code": "NY",
+      "state_name": "New York",
+      "coverage_scope": "statewide_dol_plus_nyc_and_buffalo",
+      "licensing_authority": "NYSDOL + NYC DOB + NYC DCWP + City of Buffalo",
+      "ingested_or_remote_count_measured": 124239,
+      "feeds": [
+        {
+          "feed_id": "ny_nyc_dob_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.cityofnewyork.us/resource/t8hj-ruu2.json",
+          "measured_records": 81628
+        },
+        {
+          "feed_id": "ny_nyc_dcwp_hic_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.cityofnewyork.us/resource/w7w3-xahh.json",
+          "measured_records": 19241
+        },
+        {
+          "feed_id": "ny_dol_statewide_contractor_registry",
+          "protocol": "socrata",
+          "endpoint": "https://data.ny.gov/resource/i4jv-zkey.json",
+          "measured_records": 15344
+        },
+        {
+          "feed_id": "ny_buffalo_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.buffalony.gov/resource/264u-ukjs.json",
+          "measured_records": 5174
+        },
+        {
+          "feed_id": "ny_dol_statewide_mold_contractors",
+          "protocol": "socrata",
+          "endpoint": "https://data.ny.gov/resource/ikqx-ispy.json",
+          "measured_records": 2550
+        },
+        {
+          "feed_id": "ny_dol_statewide_elevator_contractors",
+          "protocol": "socrata",
+          "endpoint": "https://data.ny.gov/resource/jrac-r9vc.json",
+          "measured_records": 302
+        }
+      ],
+      "notes": "New York has no statewide residential General Contractor license; general/HIC licensing is municipal/county (NYC DOB + NYC DCWP HIC + Buffalo + NYSDOL statewide public-work/mold/elevator registries covered)."
+    },
+    {
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "coverage_scope": "statewide_trades_plus_boulder",
+      "licensing_authority": "Colorado DORA (Electrical & Plumbing Boards) + City of Boulder",
+      "ingested_or_remote_count_measured": 98673,
+      "feeds": [
+        {
+          "feed_id": "co_dora_statewide_trade_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.colorado.gov/resource/7s5z-vewr.json",
+          "measured_records": 95576
+        },
+        {
+          "feed_id": "co_boulder_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services.arcgis.com/ePKBjXrBZ2vEEgWd/arcgis/rest/services/Licensed_Contractors/FeatureServer/0",
+          "measured_records": 3097
+        }
+      ],
+      "notes": "Colorado licenses Electrical and Plumbing statewide via DORA (verified codes EC, ME, JW, RW, PC, MP, JP, RP, WC, WI, WP); general building contractors are licensed per municipality."
+    },
+    {
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "coverage_scope": "statewide_roofing_asbestos_plus_chicago_and_normal",
+      "licensing_authority": "Illinois IDFPR + IDPH + City of Chicago BACP + Town of Normal",
+      "ingested_or_remote_count_measured": 95907,
+      "feeds": [
+        {
+          "feed_id": "il_idfpr_statewide_roofing_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://illinois-edp.data.socrata.com/resource/pzzh-kp68.json",
+          "measured_records": 68470
+        },
+        {
+          "feed_id": "il_chicago_home_repair_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.cityofchicago.org/resource/r5kz-chrr.json",
+          "measured_records": 26322
+        },
+        {
+          "feed_id": "il_normal_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://gispub.normal.org/tongis/rest/services/OpenData/Contractors_Public/MapServer/0",
+          "measured_records": 967
+        },
+        {
+          "feed_id": "il_idph_statewide_asbestos_contractors",
+          "protocol": "socrata",
+          "endpoint": "https://illinois-edp.data.socrata.com/resource/kt5u-9dcu.json",
+          "measured_records": 148
+        }
+      ],
+      "notes": "Illinois has no statewide General Contractor license; statewide licensing covers Roofing (IDFPR), Asbestos/Plumbing (IDPH), while general/home-repair licensing is municipal."
+    },
+    {
+      "state_code": "OR",
+      "state_name": "Oregon",
+      "coverage_scope": "statewide_open_api",
+      "licensing_authority": "Oregon Construction Contractors Board (CCB) + Oregon Building Codes Division (BCD)",
+      "ingested_or_remote_count_measured": 95195,
+      "feeds": [
+        {
+          "feed_id": "or_ccb_statewide_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.oregon.gov/resource/g77e-6bhs.json",
+          "measured_records": 56686
+        },
+        {
+          "feed_id": "or_bcd_statewide_trade_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.oregon.gov/resource/vhbr-cuaq.json",
+          "measured_records": 38509
+        }
+      ],
+      "notes": "Full statewide CCB general/specialty active contractor roster plus BCD electrical, plumbing, boiler, elevator, and prefabricated structure trade licenses."
+    },
+    {
+      "state_code": "WA",
+      "state_name": "Washington",
+      "coverage_scope": "statewide_open_api_plus_seattle",
+      "licensing_authority": "Washington State Department of Labor & Industries (L&I) + City of Seattle",
+      "ingested_or_remote_count_measured": 69226,
+      "feeds": [
+        {
+          "feed_id": "wa_li_statewide_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.wa.gov/resource/m8qx-ubtq.json",
+          "measured_records": 60000
+        },
+        {
+          "feed_id": "wa_seattle_construction_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://cos-data.seattle.gov/resource/wnbq-64tb.json",
+          "measured_records": 9226
+        }
+      ],
+      "notes": "Statewide L&I Construction, Electrical, Plumbing, and Elevator Contractor roster plus Seattle NAICS-23 construction business tax licenses."
+    },
+    {
+      "state_code": "UT",
+      "state_name": "Utah",
+      "coverage_scope": "metro_county_open_api",
+      "licensing_authority": "Salt Lake County Addressing & Construction Services (Utah DOPL statewide portal lacks open Socrata/ArcGIS API)",
+      "ingested_or_remote_count_measured": 63046,
+      "feeds": [
+        {
+          "feed_id": "ut_salt_lake_county_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Hnsn_aprx/FeatureServer/27",
+          "measured_records": 63046
+        }
+      ],
+      "notes": "63,046 Salt Lake County Hansen contractor-application records deduplicated deterministically by CONTID slug. Full Utah DOPL statewide roster requires bulk file request to commerce.utah.gov."
+    },
+    {
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "coverage_scope": "major_metro_open_api",
+      "licensing_authority": "City of Philadelphia Department of Licenses & Inspections + Municipality of Monroeville",
+      "ingested_or_remote_count_measured": 44967,
+      "feeds": [
+        {
+          "feed_id": "pa_philadelphia_trade_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/TRADE_LICENSES/FeatureServer/0",
+          "measured_records": 42726
+        },
+        {
+          "feed_id": "pa_monroeville_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services9.arcgis.com/8FOQ9nDvQJjqML1o/arcgis/rest/services/Contractor_Database_Public_VIEW/FeatureServer/0",
+          "measured_records": 2241
+        }
+      ],
+      "notes": "Pennsylvania has no statewide competency-tested General Contractor license; PA Attorney General HICPA registry has no open API (data.pa.gov fwj2-whnj publishes aggregate county counts only)."
+    },
+    {
+      "state_code": "DE",
+      "state_name": "Delaware",
+      "coverage_scope": "statewide_open_api",
+      "licensing_authority": "Delaware Division of Revenue + Division of Professional Regulation (DPR) + DNREC",
+      "ingested_or_remote_count_measured": 29059,
+      "feeds": [
+        {
+          "feed_id": "de_dpr_statewide_trade_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.delaware.gov/resource/pjnv-eaih.json",
+          "measured_records": 14736
+        },
+        {
+          "feed_id": "de_dor_statewide_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.delaware.gov/resource/5zy2-grhr.json",
+          "measured_records": 14209
+        },
+        {
+          "feed_id": "de_dnrec_well_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.delaware.gov/resource/2dnk-irgr.json",
+          "measured_records": 114
+        }
+      ],
+      "notes": "Covers Delaware Resident & Non-Resident Contractors, Electrical, Plumbing/HVACR, Elevator Mechanics, and Water Well Contractors (excluding Homeowner's Permits and Apprentices)."
+    },
+    {
+      "state_code": "DC",
+      "state_name": "District of Columbia",
+      "coverage_scope": "district_wide_open_api",
+      "licensing_authority": "DC Department of Licensing and Consumer Protection (DLCP)",
+      "ingested_or_remote_count_measured": 20669,
+      "feeds": [
+        {
+          "feed_id": "dc_washington_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/0",
+          "measured_records": 20669
+        }
+      ],
+      "notes": "Filtered strictly via CATEGORYSERVICETYPE = 'Contractor and Construction Services' (General Contractors/Construction Managers & Home Improvement Contractors; excludes salespersons)."
+    },
+    {
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "coverage_scope": "county_open_api",
+      "licensing_authority": "Montgomery County OCP/DPS (Building, Electrical Business, Master Electrician, Limited Electrical Business, Fire Protection)",
+      "ingested_or_remote_count_measured": 11527,
+      "feeds": [
+        {
+          "feed_id": "md_montgomery_master_electrician_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.montgomerycountymd.gov/resource/v8mn-6i2r.json",
+          "measured_records": 4235
+        },
+        {
+          "feed_id": "md_montgomery_electrical_business_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://opendata.maryland.gov/resource/ydri-y5u9.json",
+          "measured_records": 3479
+        },
+        {
+          "feed_id": "md_montgomery_building_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://opendata.maryland.gov/resource/c7hs-c9qq.json",
+          "measured_records": 2575
+        },
+        {
+          "feed_id": "md_montgomery_fire_system_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.montgomerycountymd.gov/resource/yjd7-guhd.json",
+          "measured_records": 820
+        },
+        {
+          "feed_id": "md_montgomery_limited_electrical_business_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.montgomerycountymd.gov/resource/rmjr-4zb9.json",
+          "measured_records": 418
+        }
+      ],
+      "notes": "Howard County qa5k-m2n2 excluded because it omits licensee/business names completely. Maryland Home Improvement Commission (MHIC / DLLR) statewide web search has no open Socrata/ArcGIS endpoint; PIA bulk roster request available via labor.maryland.gov."
+    },
+    {
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "coverage_scope": "major_metro_open_api",
+      "licensing_authority": "City of Kansas City Regulated Industries / Planning & Development",
+      "ingested_or_remote_count_measured": 5166,
+      "feeds": [
+        {
+          "feed_id": "mo_kcmo_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.kcmo.org/resource/pnm4-68wg.json",
+          "measured_records": 5166
+        }
+      ],
+      "notes": "Missouri has no statewide General Contractor license; contractor licensing is strictly municipal/county."
+    },
+    {
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "coverage_scope": "major_metro_open_api",
+      "licensing_authority": "City of Cleveland Department of Building and Housing",
+      "ingested_or_remote_count_measured": 3491,
+      "feeds": [
+        {
+          "feed_id": "oh_cleveland_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services3.arcgis.com/dty2kHktVXHrqO8i/arcgis/rest/services/Active_Contractor_Registrations/FeatureServer/0",
+          "measured_records": 3491
+        }
+      ],
+      "notes": "Ohio has no statewide residential General Contractor license (municipal registration in Cleveland, Cincinnati, Columbus); OCILB commercial MEP roster requires Ohio eLicense public-records export."
+    },
+    {
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "coverage_scope": "major_metro_open_api",
+      "licensing_authority": "Louisville Metro Department of Codes and Regulations",
+      "ingested_or_remote_count_measured": 3231,
+      "feeds": [
+        {
+          "feed_id": "ky_louisville_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Active_Contractors/FeatureServer/0",
+          "measured_records": 3231
+        }
+      ],
+      "notes": "Kentucky has no statewide General Contractor license (building contractors are licensed locally; KY Dept. of Housing, Buildings and Construction covers electrical/plumbing/HVAC via portal)."
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "coverage_scope": "major_metro_open_api",
+      "licensing_authority": "City of New Orleans Safety & Permits / Bureau of Revenue",
+      "ingested_or_remote_count_measured": 853,
+      "feeds": [
+        {
+          "feed_id": "la_nola_contractor_licenses",
+          "protocol": "socrata",
+          "endpoint": "https://data.nola.gov/resource/iqay-p646.json",
+          "measured_records": 853
+        }
+      ],
+      "notes": "New Orleans construction/trade licenses active via Socrata; statewide Louisiana State Licensing Board for Contractors (LSLBC) requires bulk roster request via lslbc.louisiana.gov."
+    },
+    {
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "coverage_scope": "statewide_hic_layer",
+      "licensing_authority": "Tennessee Department of Commerce and Insurance — Board for Licensing Contractors",
+      "ingested_or_remote_count_measured": 525,
+      "feeds": [
+        {
+          "feed_id": "tn_statewide_home_improvement_contractors",
+          "protocol": "arcgis",
+          "endpoint": "https://services3.arcgis.com/6NilKQ6gRj0zOeXh/arcgis/rest/services/HomeInspectionandHomeImprovementList/FeatureServer/0",
+          "measured_records": 525
+        }
+      ],
+      "notes": "Open ArcGIS layer covers Tennessee Home Improvement Contractors; full General/MEP roster on verify.tn.gov requires TDCI public-record roster request."
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "coverage_scope": "county_verified_state_roster",
+      "licensing_authority": "Burke County Community Development (verifying NCLBGC / NCBEEC / NCSBPHC licenses)",
+      "ingested_or_remote_count_measured": 165,
+      "feeds": [
+        {
+          "feed_id": "nc_burke_contractor_licenses",
+          "protocol": "arcgis",
+          "endpoint": "https://services3.arcgis.com/axQ4OCSpcxALIQsV/arcgis/rest/services/AppSites_for_Validation_Tool/FeatureServer/3",
+          "measured_records": 165
+        }
+      ],
+      "notes": "Statewide North Carolina boards (NCLBGC, NCBEEC, NCSBPHC) do not expose open Socrata/ArcGIS endpoints; statewide master files require board roster requests."
+    }
+  ],
+  "municipal_licensing_jurisdictions": [
+    {
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "state_trade_board": "Indiana Professional Licensing Agency (IPLA) — Indiana Plumbing Commission (plumbing only)",
+      "municipal_licensing_structure": "No statewide General, Electrical, or HVAC Contractor license; contractor licensing is administered by cities/counties (Indianapolis/Marion County DBNS, South Bend, Fort Wayne/Allen County).",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "state_trade_board": "Kansas Roofing Registration Act (Attorney General) — no statewide General Contractor board",
+      "municipal_licensing_structure": "General, electrical, plumbing, and mechanical contractor licensing is administered locally by cities and counties (Wichita/Sedgwick County MABCD, Johnson County Contractor Licensing, Topeka).",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "ME",
+      "state_name": "Maine",
+      "state_trade_board": "Maine Office of Professional and Occupational Regulation (OPOR — Electricians' Examining Board & Plumbers' Examining Board)",
+      "municipal_licensing_structure": "No statewide General Contractor or Home Improvement Contractor license; general construction is regulated via municipal building permits, while OPOR trade lookup has no open Socrata/ArcGIS API.",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "state_trade_board": "New Hampshire Office of Professional Licensure and Certification (OPLC — Electricians' Board & Mechanical Safety and Licensing Board)",
+      "municipal_licensing_structure": "No statewide General Contractor license; general construction is regulated at town/city level, while OPLC trade verification portal has no open Socrata/ArcGIS API.",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "state_trade_board": "South Dakota Electrical Commission & South Dakota State Plumbing Commission (DLR)",
+      "municipal_licensing_structure": "No statewide General Contractor competency license (Contractor's Excise Tax license via SD Dept. of Revenue + municipal contractor licenses in Sioux Falls, Rapid City, Aberdeen).",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "WY",
+      "state_name": "Wyoming",
+      "state_trade_board": "Wyoming Department of Fire Prevention and Electrical Safety (electrical only)",
+      "municipal_licensing_structure": "No statewide General, Plumbing, or HVAC Contractor license; contractor licensing is administered strictly by municipal/county building departments (Cheyenne, Casper, Laramie, Teton County).",
+      "covered_cities_in_uspipeline": []
+    },
+    {
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "state_trade_board": "Colorado DORA (Electrical & Plumbing statewide — ingested)",
+      "municipal_licensing_structure": "General Building Contractors licensed municipally.",
+      "covered_cities_in_uspipeline": [
+        "Colorado Statewide (DORA Electrical/Plumbing)",
+        "Boulder"
+      ]
+    },
+    {
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "state_trade_board": "Illinois IDFPR Roofing & IDPH Asbestos/Plumbing (ingested)",
+      "municipal_licensing_structure": "General & Home Repair Contractors licensed municipally.",
+      "covered_cities_in_uspipeline": [
+        "Illinois Statewide (Roofing & Asbestos)",
+        "Chicago",
+        "Normal"
+      ]
+    },
+    {
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "state_trade_board": "Kentucky Department of Housing, Buildings and Construction (MEP trades)",
+      "municipal_licensing_structure": "General Building Contractors licensed municipally.",
+      "covered_cities_in_uspipeline": [
+        "Louisville"
+      ]
+    },
+    {
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "state_trade_board": "None for general construction",
+      "municipal_licensing_structure": "All general and specialty contractors licensed municipally.",
+      "covered_cities_in_uspipeline": [
+        "Kansas City"
+      ]
+    },
+    {
+      "state_code": "NY",
+      "state_name": "New York",
+      "state_trade_board": "NYSDOL Public Work / Mold / Elevator (ingested)",
+      "municipal_licensing_structure": "General & Home Improvement Contractors licensed by city/county.",
+      "covered_cities_in_uspipeline": [
+        "New York City (DOB & DCWP HIC)",
+        "Buffalo",
+        "New York Statewide (NYSDOL)"
+      ]
+    },
+    {
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "state_trade_board": "Ohio Construction Industry Licensing Board (OCILB — commercial MEP only)",
+      "municipal_licensing_structure": "Residential and General Contractors registered municipally.",
+      "covered_cities_in_uspipeline": [
+        "Cleveland",
+        "Cincinnati (Permits/Violations)"
+      ]
+    },
+    {
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "state_trade_board": "PA Office of Attorney General (HICPA registration)",
+      "municipal_licensing_structure": "Competency-tested contractor and trade licenses issued municipally.",
+      "covered_cities_in_uspipeline": [
+        "Philadelphia",
+        "Monroeville"
+      ]
+    },
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "state_trade_board": "TDLR (HVAC/Electrical/Elevator/Well — ingested) & TSBPE (Plumbing)",
+      "municipal_licensing_structure": "General & Roofing Contractors registered municipally.",
+      "covered_cities_in_uspipeline": [
+        "Texas Statewide (TDLR)",
+        "Dallas",
+        "Arlington",
+        "Austin"
+      ]
+    }
+  ],
+  "portal_restricted_or_captcha_gated": [
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "official_agency": "Alabama Licensing Board for General Contractors & Alabama Home Builders Licensure Board",
+      "restriction_type": "web_search_session_or_captcha_no_open_api",
+      "legal_bulk_acquisition_path": "Written public-records roster request to Alabama Licensing Board for General Contractors (genconbd.alabama.gov) and Home Builders Licensure Board (hblb.alabama.gov)."
+    },
+    {
+      "state_code": "AK",
+      "state_name": "Alaska",
+      "official_agency": "Alaska Department of Commerce, Community, and Economic Development — Division of Corporations, Business and Professional Licensing",
+      "restriction_type": "interactive_portal_export_no_socrata_arcgis_api",
+      "legal_bulk_acquisition_path": "Official CBPL Professional License Download / Public Records Request via commerce.alaska.gov/web/cbpl/ProfessionalLicensing."
+    },
+    {
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "official_agency": "Arizona Registrar of Contractors (AZ ROC)",
+      "restriction_type": "salesforce_portal_and_manual_posting_list_no_rest_api",
+      "legal_bulk_acquisition_path": "Official AZ ROC Posting List bulk CSV download page (roc.az.gov/posting-list) or Arizona Public Records Law roster request; Mesa municipal permits/violations already active in TRACTOR_FEEDS."
+    },
+    {
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "official_agency": "Arkansas Contractors Licensing Board (Department of Labor and Licensing)",
+      "restriction_type": "portal_form_search_no_open_api",
+      "legal_bulk_acquisition_path": "Arkansas Freedom of Information Act roster request to Arkansas Contractors Licensing Board (labor.arkansas.gov/licensing/contractors-licensing-board)."
+    },
+    {
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "official_agency": "Georgia Secretary of State — State Licensing Board for Residential and Commercial General Contractors",
+      "restriction_type": "captcha_and_waf_gated_goals_portal",
+      "legal_bulk_acquisition_path": "Official Georgia SOS GOALS / Professional Licensing Roster Purchase & Open Records Request (sos.ga.gov)."
+    },
+    {
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "official_agency": "Hawaii Department of Commerce and Consumer Affairs (DCCA) — Contractors License Board (PVL)",
+      "restriction_type": "captcha_gated_mypvl_search_no_open_api",
+      "legal_bulk_acquisition_path": "Official DCCA PVL Public Records / Licensee List Request (cca.hawaii.gov/pvl); Honolulu DPP building permits already active in TRACTOR_FEEDS."
+    },
+    {
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "official_agency": "Iowa Department of Inspections, Appeals, and Licensing (DIAL) — Construction Contractor Registration & Plumbing/Mechanical Systems Board",
+      "restriction_type": "portal_search_no_socrata_contractor_dataset",
+      "legal_bulk_acquisition_path": "Official Iowa DIAL Open Records Request / Contractor Registration Roster export via dial.iowa.gov (verified data.iowa.gov Socrata catalog contains zero construction contractor license datasets)."
+    },
+    {
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "official_agency": "Idaho Division of Occupational and Professional Licenses (DOPL) — Idaho Contractors Board",
+      "restriction_type": "interactive_portal_no_open_rest_api",
+      "legal_bulk_acquisition_path": "Official Idaho DOPL Public Roster / Public Records Request via dopl.idaho.gov."
+    },
+    {
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "official_agency": "Massachusetts OCABR (Home Improvement Contractor Registry) & Division of Occupational Licensure / BBRS (Construction Supervisor Licensing)",
+      "restriction_type": "eplace_portal_search_no_open_socrata_arcgis_api",
+      "legal_bulk_acquisition_path": "Massachusetts Public Records Law bulk CSV roster request to OCABR (mass.gov/orgs/office-of-consumer-affairs-and-business-regulation) and DOL; Boston, Cambridge, Somerville, and Framingham permit silos already live."
+    },
+    {
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "official_agency": "Michigan Department of Licensing and Regulatory Affairs (LARA) — Bureau of Construction Codes",
+      "restriction_type": "aca_portal_search_no_open_rest_api",
+      "legal_bulk_acquisition_path": "Official Michigan LARA FOIA / MiPLUS Licensee List download via michigan.gov/lara; Detroit BSEED building/trades permits and violations already active in TRACTOR_FEEDS."
+    },
+    {
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "official_agency": "Minnesota Department of Labor and Industry (DLI) — Construction Codes and Licensing Division",
+      "restriction_type": "interactive_ims_form_export_no_rest_api",
+      "legal_bulk_acquisition_path": "Official Minnesota DLI iMS Licensing Data Download portal (dli.mn.gov/business/get-licenses-and-permits/licensing-data-available-download)."
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "official_agency": "Mississippi State Board of Contractors (MSBOC)",
+      "restriction_type": "portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "Mississippi Public Records Act roster request to Mississippi State Board of Contractors (msboc.us)."
+    },
+    {
+      "state_code": "MT",
+      "state_name": "Montana",
+      "official_agency": "Montana Department of Labor and Industry — Construction Contractor Registration & Professional Licensing",
+      "restriction_type": "ebiz_portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "Official Montana DLI Licensee Lookup / Public Roster Request via dli.mt.gov."
+    },
+    {
+      "state_code": "ND",
+      "state_name": "North Dakota",
+      "official_agency": "North Dakota Secretary of State — Contractor Licensing & North Dakota State Electrical Board",
+      "restriction_type": "firststop_portal_gated_no_open_api",
+      "legal_bulk_acquisition_path": "North Dakota Open Records request to ND Secretary of State FirstStop (sos.nd.gov) and ND State Electrical Board."
+    },
+    {
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "official_agency": "Nebraska Department of Labor (Contractor Registration) & Nebraska State Electrical Division",
+      "restriction_type": "portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "Nebraska Public Records request to Nebraska Department of Labor (dol.nebraska.gov) and State Electrical Division."
+    },
+    {
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "official_agency": "New Jersey Division of Consumer Affairs — Home Improvement Contractors & Trade Examining Boards",
+      "restriction_type": "mylicense_session_and_captcha_gated_no_open_api",
+      "legal_bulk_acquisition_path": "New Jersey OPRA bulk licensee list request to NJ Division of Consumer Affairs (njconsumeraffairs.gov)."
+    },
+    {
+      "state_code": "NM",
+      "state_name": "New Mexico",
+      "official_agency": "New Mexico Regulation and Licensing Department — Construction Industries Division (CID)",
+      "restriction_type": "nm_plus_portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "New Mexico IPRA public records roster request to RLD Construction Industries Division (rld.nm.gov/construction-industries)."
+    },
+    {
+      "state_code": "NV",
+      "state_name": "Nevada",
+      "official_agency": "Nevada State Contractors Board (NSCB)",
+      "restriction_type": "portal_session_gated_no_open_api",
+      "legal_bulk_acquisition_path": "Official NSCB License Data / Master Files download & Nevada Public Records request via nvcontractorsboard.com."
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "official_agency": "Oklahoma Construction Industries Board (CIB)",
+      "restriction_type": "portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "Oklahoma Open Records Act roster request to Oklahoma Construction Industries Board (oklahoma.gov/cib) covering Roofing, Electrical, Plumbing, and Mechanical contractors."
+    },
+    {
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "official_agency": "Rhode Island Department of Business Regulation — Contractors' Registration and Licensing Board (CRLB)",
+      "restriction_type": "portal_search_no_open_socrata_arcgis_api",
+      "legal_bulk_acquisition_path": "Rhode Island APRA public records roster request to RI CRLB (crb.ri.gov)."
+    },
+    {
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "official_agency": "South Carolina Department of Labor, Licensing and Regulation (LLR) — Contractor's Licensing Board & Residential Builders Commission",
+      "restriction_type": "captcha_gated_llr_lookup_no_open_api",
+      "legal_bulk_acquisition_path": "Official SC LLR FOIA / Licensee Roster Request (llr.sc.gov)."
+    },
+    {
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "official_agency": "Virginia Department of Professional and Occupational Regulation (DPOR) — Board for Contractors",
+      "restriction_type": "portal_gated_no_open_socrata_arcgis_api",
+      "legal_bulk_acquisition_path": "Official Virginia DPOR Public Records / Regulant Roster Request via dpor.virginia.gov; Norfolk permits and violations already active in TRACTOR_FEEDS."
+    },
+    {
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "official_agency": "Vermont Secretary of State — Office of Professional Regulation (Residential Contractor Registry) & Division of Fire Safety (Electrical/Plumbing)",
+      "restriction_type": "ngls_portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "Official Vermont OPR Public Roster / Public Records Request via sos.vermont.gov/opr."
+    },
+    {
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "official_agency": "Wisconsin Department of Safety and Professional Services (DSPS — Dwelling Contractor, Qualifier, Electrical, Plumbing, HVAC)",
+      "restriction_type": "licenselookup_portal_no_open_rest_api",
+      "legal_bulk_acquisition_path": "Official Wisconsin DSPS Credentialing Open Records / Roster Export via dsps.wi.gov."
+    },
+    {
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "official_agency": "West Virginia Division of Labor — West Virginia Contractor Licensing Board",
+      "restriction_type": "portal_search_no_open_api",
+      "legal_bulk_acquisition_path": "West Virginia FOIA public roster request to WV Contractor Licensing Board (labor.wv.gov)."
+    }
+  ],
+  "publisher": "US Pipeline (https://uspipeline.ai) — DX Properties LLC",
+  "license": "CC-BY-4.0",
+  "canonical_url": "https://uspipeline.ai/open-datasets/"
+}

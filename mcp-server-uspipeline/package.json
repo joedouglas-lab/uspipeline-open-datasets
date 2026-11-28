@@ -1,0 +1,23 @@
+{
+  "name": "uspipeline-mcp-server",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for US Pipeline (https://uspipeline.ai) \u2014 14.2M+ live US building permits, state contractor licenses, and municipal construction benchmarks.",
+  "type": "module",
+  "bin": {
+    "uspipeline-mcp": "./index.mjs"
+  },
+  "homepage": "https://uspipeline.ai/open-datasets/",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "uspipeline",
+    "building-permits",
+    "contractors",
+    "cslb",
+    "real-estate"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joedouglas-lab/uspipeline-open-datasets.git"
+  }
+}
