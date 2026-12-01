@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "ai.uspipeline/uspipeline-mcp-server",
+  "description": "Verify 2.01M+ US contractor licenses, search building permits & code violations, and query 6 US Pipeline.AI construction indexes.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/joedouglas-lab/uspipeline-open-datasets",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "1.2.0"
+  },
+  "packages": [
+    {
+      "registry_name": "npm",
+      "name": "uspipeline-mcp-server",
+      "version": "1.2.0",
+      "runtime_hint": "npx"
+    }
+  ]
+}

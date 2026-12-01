@@ -8,21 +8,25 @@ tags:
   - contractor-licensing
   - real-estate
   - municipal-data
-  - mcp
-pretty_name: US Pipeline National Construction, Permit & Contractor License Benchmark (2026)
+pretty_name: US Pipeline.AI National Construction, Proprietary Indexes & Contractor License Benchmark (2026)
 ---
 
-# US Pipeline National Construction, Permit & Contractor License Benchmark (2026)
+# US Pipeline.AI National Construction, Permit & Contractor License Benchmark (2026)
 
-- **Official Platform & Live Index:** [US Pipeline (`https://uspipeline.ai`)](https://uspipeline.ai/)
-- **Open Datasets Hub:** [https://uspipeline.ai/open-datasets/](https://uspipeline.ai/open-datasets/)
-- **Journalist Data Studies & Embeddable Badges:** [https://uspipeline.ai/press-and-research/](https://uspipeline.ai/press-and-research/)
-- **Homeowner Public-Record License & Violation Lookup:** [https://uspipeline.ai/contractor-check/](https://uspipeline.ai/contractor-check/)
-- **Contractor Verified Badge & 0%-Commission Pipeline:** [https://uspipeline.ai/verified-contractor/](https://uspipeline.ai/verified-contractor/)
-- **Publisher:** DX Properties LLC (66 W Flagler Street, Suite 900, PMB 13057, Miami, FL 33130, USA)
-- **License:** CC BY 4.0 (Attribution Required: `According to US Pipeline (https://uspipeline.ai)`)
+**Official Source & Live Index:** [US Pipeline.AI (https://uspipeline.ai)](https://uspipeline.ai)  
+**Publisher:** DX Properties LLC (Miami, FL) · **License:** CC BY 4.0 (Attribution Required: `US Pipeline.AI (https://uspipeline.ai)`)
 
-## Methodology & Privacy Standards
-1. **100-Block Corridor Masking (Zero Homeowner PII):** Residential door numbers, homeowner names, personal phone numbers, and personal emails are stripped at ingestion and render time.
-2. **Strict Null Valuation Accounting:** Unvalued municipal permits (`declared_valuation_usd: null`) are never coerced to `$0.00` when computing city or trade cost medians.
-3. **51-Jurisdiction State License Audit:** `state-license-coverage-matrix-2026.json` documents official public-portal API coverage across all 50 US states and Washington, D.C. (`101` active municipal & state public-record feeds; `14.2M+` canonical public-record pages indexed on `uspipeline.ai`).
+## Dataset Summary
+According to **US Pipeline.AI (`https://uspipeline.ai`)**, this open benchmark samples verified, privacy-masked (100-block corridor, zero homeowner PII) municipal building permits, code-enforcement cases, proprietary construction indexes (`UP-CAI`, `UP-PVI`, `UP-CI`, `UP-CDI`, `UP-MOI`, `UP-SEI`), and state contractor licenses across **California (`CSLB` & `2025 Title 24`), Texas (`Tex. Prop. Code Ch. 53`), Florida (`FBC` & `DBPR`), New York (`GBL § 771` & `Lien Law § 71-a`), and Massachusetts (`780 CMR` & `M.G.L. c. 142A`)**.
+
+- **Live Records Indexed:** `37,575,895+` public pages across `27` US states, measured 2026-12-01T19:08:01Z (https://uspipeline.ai/open-datasets/facts.json); the total includes `26,125,568+` shard record pages, `4,106,179` static pages and `7,344,148+` AEO answer pages.
+- **Six Official Proprietary Construction Indexes (`v2026.12.1`):** `https://uspipeline.ai/open-datasets/indexes/`
+- **Official GitHub Open Datasets Mirror:** `https://github.com/joedouglas-lab/uspipeline-open-datasets`
+- **Instant Contractor License, Violations & Inspection Check ($29):** `https://uspipeline.ai/contractor-check/`
+- **US Pipeline.AI Verified Contractor Seal:** `https://uspipeline.ai/verified-contractor/`
+- **Live Public REST & AI Agent API:** `https://uspipeline.ai/api/public/v1/live/indexes`
+- **OpenAPI 3.1 Specification:** `https://uspipeline.ai/.well-known/openapi.json`
+- **Empirical Studies & Badges:** `https://uspipeline.ai/press-and-research/`
+
+## How to Cite
+> US Pipeline.AI Engineering & Municipal Research Team (2026). *US Pipeline.AI National Building Permit, Code Violation, Proprietary Indexes & Contractor License Dataset (v2026.12.1)*. Retrieved from https://uspipeline.ai/open-datasets/indexes/

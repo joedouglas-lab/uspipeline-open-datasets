@@ -1,0 +1,21 @@
+{
+  "schema_version": "2026-12",
+  "platform": "openai-chatgpt-codex-mcp-plugin",
+  "replaces_deprecated": "Custom GPT Store (retiring 2026-12-11)",
+  "name": "US Pipeline.AI Construction & Contractor Intelligence",
+  "publisher": "DX Properties LLC (https://uspipeline.ai)",
+  "discovery_manifest_url": "https://uspipeline.ai/.well-known/mcp.json",
+  "openapi_spec_url": "https://uspipeline.ai/.well-known/openapi.json",
+  "stdio_package": "uspipeline-mcp-server@1.2.0",
+  "authentication": {
+    "type": "none"
+  },
+  "tools": [
+    "verify_contractor_license",
+    "search_building_permits",
+    "check_code_violations",
+    "compare_construction_markets",
+    "estimate_permit_valuation",
+    "get_contractor_solutions"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "US Pipeline.AI Proprietary Municipal Construction, Valuation, Compliance & Electrification Indexes (v2026.12.1)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-01",
+  "version": "v2026.12.1",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "US Pipeline.AI Engineering & Municipal Research Team",
+      "affiliation": "DX Properties LLC (https://uspipeline.ai)"
+    }
+  ],
+  "description": "Six reproducible construction intelligence indexes (UP-CAI, UP-PVI, UP-CI, UP-CDI, UP-MOI, UP-SEI) derived from verified US municipal building permits, municipal code-enforcement cases, and 2.01M+ state contractor licenses, strictly enforcing NULL != 0 and 100-block privacy masking.",
+  "keywords": [
+    "US Pipeline.AI",
+    "building permits",
+    "contractor licensing",
+    "construction activity index",
+    "permit valuation index",
+    "solar adoption",
+    "code enforcement"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://uspipeline.ai/open-datasets/indexes/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/joedouglas-lab/uspipeline-open-datasets",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
