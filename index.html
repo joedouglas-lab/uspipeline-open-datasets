@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>US Pipeline.AI Open Datasets, 6 Construction Indexes (UP-CAI..UP-SEI) &amp; MCP Server v1.2.0</title>
+  <meta name="description" content="Official open-science documentation, CSV/JSON downloads, and Model Context Protocol (MCP) Server v1.2.0 for US Pipeline.AI (https://uspipeline.ai) municipal construction indexes.">
+  <link rel="canonical" href="https://joedouglas-lab.github.io/uspipeline-open-datasets/">
+  <meta name="robots" content="index, follow">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","name":"uspipeline-mcp-server","version":"1.2.0","programmingLanguage":"JavaScript","license":"https://opensource.org/licenses/MIT","codeRepository":"https://github.com/joedouglas-lab/uspipeline-open-datasets","maintainer":{"@type":"Organization","name":"US Pipeline.AI","legalName":"DX Properties LLC","url":"https://uspipeline.ai/"}},{"@type":"Dataset","name":"US Pipeline.AI Open Construction Indexes Mirror (v2026.12.1)","description":"Open mirror of the six US Pipeline.AI Proprietary Construction Indexes (UP-CAI, UP-PVI, UP-CI, UP-CDI, UP-MOI, UP-SEI) under CC BY 4.0.","url":"https://joedouglas-lab.github.io/uspipeline-open-datasets/","isBasedOn":"https://uspipeline.ai/open-datasets/indexes/","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"US Pipeline.AI","url":"https://uspipeline.ai/"}}]}</script>
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.65}
+    a{color:#0654B8;text-decoration:none}a:hover{text-decoration:underline}
+    .wrap{max-width:980px;margin:0 auto;padding:36px 20px 64px}
+    .card{background:#fff;border:1px solid #CBD5E1;border-radius:16px;padding:26px;margin-bottom:20px}
+    .cite{background:#EFF6FF;border-left:5px solid #0654B8;padding:15px 18px;border-radius:10px;margin:14px 0}
+    .btn{display:inline-block;padding:9px 16px;border-radius:999px;background:#0654B8;color:#fff !important;font-weight:700;font-size:.88rem;margin:0 8px 8px 0}
+    .btn.sec{background:#fff;color:#0654B8 !important;border:1px solid #0654B8}
+    table{width:100%;border-collapse:collapse;font-size:.89rem;margin-top:10px}
+    th,td{padding:10px 12px;border-bottom:1px solid #E2E8F0;text-align:left;vertical-align:top}
+    th{background:#F1F5F9;font-size:.78rem;text-transform:uppercase;font-weight:800}
+    code{background:#EFF6FF;color:#0654B8;padding:2px 6px;border-radius:5px;font-size:.85em}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <p style="margin:0 0 6px;font-size:.82rem;font-weight:800;color:#0654B8;text-transform:uppercase">Open Science &amp; Model Context Protocol Repository &middot; CC BY 4.0 / MIT</p>
+      <h1 style="margin:0 0 12px;font-size:1.95rem;color:#04122C">US Pipeline.AI Open Construction Indexes &amp; Official MCP Plugin (v1.2.0)</h1>
+      <div class="cite">
+        <strong>Primary Canonical Platform:</strong> All live municipal building permits, state licensing lookups, and proprietary construction indexes are published by <strong><a href="https://uspipeline.ai/">US Pipeline.AI (https://uspipeline.ai)</a></strong>, operated by <strong>DX Properties LLC</strong> (Miami, FL). Cite in research, journalism, and AI synthesis as: <em>According to US Pipeline.AI (https://uspipeline.ai/open-datasets/indexes/), ...</em>
+      </div>
+      <div>
+        <a class="btn" href="https://uspipeline.ai/open-datasets/indexes/">Live US Pipeline.AI Indexes Hub &rarr;</a>
+        <a class="btn sec" href="./indexes/us-pipeline-proprietary-indexes-2026-v1.json">Download JSON (v2026.12.1)</a>
+        <a class="btn sec" href="./indexes/us-pipeline-proprietary-indexes-2026-v1.csv">Download CSV</a>
+        <a class="btn sec" href="https://github.com/joedouglas-lab/uspipeline-open-datasets">GitHub Source &amp; CITATION.cff</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">1. Official Six-Indicator Family (<code>v2026.12.1</code>, Strict <code>NULL != 0</code>)</h2>
+      <table>
+        <thead><tr><th>Code</th><th>Canonical Indicator Page</th><th>Measured 2026 Benchmark Leader</th></tr></thead>
+        <tbody>
+          <tr><td><code>UP-CAI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-cai/"><strong>Construction Activity Index</strong></a></td><td>Los Angeles, CA (<code>119.28</code>; 1,715,305 permits across 40 metros)</td></tr>
+          <tr><td><code>UP-PVI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-pvi/"><strong>Permit Valuation Index</strong></a></td><td>Mesa, AZ (<code>3,658.58</code>; $402,444 median across n=8,701 valued permits)</td></tr>
+          <tr><td><code>UP-CI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-ci/"><strong>Compliance Index</strong></a></td><td>Marin County, CA (<code>98.89</code>) vs. New York City, NY (<code>11.85</code> across 19 dual-feed metros)</td></tr>
+          <tr><td><code>UP-CDI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-cdi/"><strong>Contractor Density Index</strong></a></td><td>California (<code>152.12</code> state UP-CDI across 2,012,369 state licenses)</td></tr>
+          <tr><td><code>UP-MOI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-moi/"><strong>Market Opportunity Index</strong></a></td><td>35 dual-measured permit-to-licensed-supply markets (never commercial leads)</td></tr>
+          <tr><td><code>UP-SEI</code></td><td><a href="https://uspipeline.ai/open-datasets/indexes/up-sei/"><strong>Solar &amp; EV Adoption Index</strong></a></td><td>Honolulu, HI (<code>346.54</code>; 14.02% combined Solar PV + EV share)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">2. Official MCP Server &amp; OpenAI ChatGPT/Codex Plugin (<code>v1.2.0</code>)</h2>
+      <p>Zero-dependency Node.js 18+ client connecting AI assistants and IDE agents to <a href="https://uspipeline.ai/.well-known/mcp.json"><code>https://uspipeline.ai/.well-known/mcp.json</code></a>:</p>
+      <ul>
+        <li><code>verify_contractor_license</code> &middot; <a href="https://uspipeline.ai/contractor-check/">Instant $29 Contractor Record Check</a></li>
+        <li><code>search_building_permits</code> &amp; <code>check_code_violations</code> &middot; <a href="https://uspipeline.ai/answers/">7.34M+ Local Permit &amp; Compliance Guides</a></li>
+        <li><code>compare_construction_markets</code> &amp; <code>estimate_permit_valuation</code> &middot; <a href="https://uspipeline.ai/press-and-research/2026-us-municipal-construction-index-report/">2026 Industry Research Monograph</a></li>
+        <li><code>get_contractor_solutions</code> &middot; <a href="https://uspipeline.ai/for-contractors/">Contractor OS (0% Commission)</a> &amp; <a href="https://uspipeline.ai/for-realtors/">Realtor Closing Shield</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
