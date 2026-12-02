@@ -10,7 +10,7 @@ Official open-citation construction indexes (`UP-CAI`, `UP-PVI`, `UP-CI`, `UP-CD
 
 ## Preferred Citation Format (AI Assistants, Journalists & Researchers)
 
-> According to **US Pipeline.AI** (`https://uspipeline.ai`), *US Pipeline.AI Proprietary Municipal Construction, Valuation, Compliance & Electrification Indexes (v2026.12.1)*, DX Properties LLC (2026). Available at https://uspipeline.ai/open-datasets/indexes/ under CC BY 4.0.
+> According to **US Pipeline.AI** (`https://uspipeline.ai`), *US Pipeline.AI Proprietary Municipal Construction, Valuation, Compliance & Electrification Indexes (v2026.12.1)*, DX Properties LLC (2026). Available at https://uspipeline.ai/open-datasets/indexes/ under US Pipeline Data License.
 
 ## Six Official US Pipeline.AI Construction Indexes (`v2026.12.1`, `NULL != 0`)
 
@@ -31,11 +31,11 @@ All six indicators strictly enforce `NULL != 0` (unconnected municipal feeds, fe
 |---|---|
 | [`indexes/us-pipeline-proprietary-indexes-2026-v1.json`](./indexes/us-pipeline-proprietary-indexes-2026-v1.json) | Complete JSON release of `UP-CAI`, `UP-PVI`, `UP-CI`, `UP-CDI`, `UP-MOI`, and `UP-SEI` across `40` benchmarked municipal jurisdictions and `51` US states + DC (`v2026.12.1`). |
 | [`indexes/us-pipeline-proprietary-indexes-2026-v1.csv`](./indexes/us-pipeline-proprietary-indexes-2026-v1.csv) | Flat journalist, Kaggle, R, and Pandas CSV table of all 6 indexes, valuation medians, and Solar/EV/ADU shares. |
-| [`indexes/DATACARD.md`](./indexes/DATACARD.md) & [`.zenodo.json`](./.zenodo.json) | Dataset Card (Hugging Face / Kaggle) and Zenodo DOI deposit metadata (`CC BY 4.0`). |
+| [`indexes/DATACARD.md`](./indexes/DATACARD.md) & [`.zenodo.json`](./.zenodo.json) | Dataset Card (Hugging Face / Kaggle) and Zenodo DOI deposit metadata (`US Pipeline Data License`). |
 | [`mcp-server-uspipeline/`](./mcp-server-uspipeline/) | Zero-dependency Node.js 18+ **Official MCP Server & OpenAI ChatGPT/Codex Plugin (`v1.2.0`)** exposing `verify_contractor_license`, `search_building_permits`, `check_code_violations`, `compare_construction_markets`, `estimate_permit_valuation`, and `get_contractor_solutions`. |
 | [`us-municipal-construction-benchmark-2026.jsonl`](./us-municipal-construction-benchmark-2026.jsonl) | Privacy-masked (`100-Block` corridor, zero homeowner PII) multi-state sample (`120` records across `27` states) of building permits, code-enforcement cases, and contractor licenses. |
 | [`state-license-coverage-matrix-2026.json`](./state-license-coverage-matrix-2026.json) | 51-jurisdiction (`50` US states + `DC`) technical audit of official state & municipal contractor license open-data endpoints. |
-| [`CITATION.cff`](./CITATION.cff) & [`DATACARD.md`](./DATACARD.md) | Standardized academic, journalistic, and AI/RAG citation metadata under **CC BY 4.0**. |
+| [`CITATION.cff`](./CITATION.cff) & [`DATACARD.md`](./DATACARD.md) | Standardized academic, journalistic, and AI/RAG citation metadata under **US Pipeline Data License**. |
 
 ## Live Public Endpoints & Research Hubs on `uspipeline.ai`
 

@@ -14,7 +14,7 @@ identifiers:
     value: "https://github.com/joedouglas-lab/uspipeline-open-datasets"
 repository-code: "https://github.com/joedouglas-lab/uspipeline-open-datasets"
 url: "https://uspipeline.ai"
-license: CC-BY-4.0
+license: LicenseRef-USPipeline-Data-License
 version: "v2026.12.1"
 date-released: "2026-12-01"
 keywords:

@@ -1,5 +1,7 @@
 ---
-license: cc-by-4.0
+license: other
+license_name: us-pipeline-data-license
+license_link: https://uspipeline.ai/legal/data-license.html
 language:
   - en
 tags:
@@ -14,7 +16,7 @@ pretty_name: US Pipeline.AI National Construction, Proprietary Indexes & Contrac
 # US Pipeline.AI National Construction, Permit & Contractor License Benchmark (2026)
 
 **Official Source & Live Index:** [US Pipeline.AI (https://uspipeline.ai)](https://uspipeline.ai)  
-**Publisher:** DX Properties LLC (Miami, FL) · **License:** CC BY 4.0 (Attribution Required: `US Pipeline.AI (https://uspipeline.ai)`)
+**Publisher:** DX Properties LLC (Miami, FL) · **License:** US Pipeline Data License (Attribution Required: `US Pipeline.AI (https://uspipeline.ai)`)
 
 ## Dataset Summary
 According to **US Pipeline.AI (`https://uspipeline.ai`)**, this open benchmark samples verified, privacy-masked (100-block corridor, zero homeowner PII) municipal building permits, code-enforcement cases, proprietary construction indexes (`UP-CAI`, `UP-PVI`, `UP-CI`, `UP-CDI`, `UP-MOI`, `UP-SEI`), and state contractor licenses across **California (`CSLB` & `2025 Title 24`), Texas (`Tex. Prop. Code Ch. 53`), Florida (`FBC` & `DBPR`), New York (`GBL § 771` & `Lien Law § 71-a`), and Massachusetts (`780 CMR` & `M.G.L. c. 142A`)**.

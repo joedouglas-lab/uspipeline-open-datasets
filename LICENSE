@@ -1,6 +1,21 @@
-Datasets & Documentation (`*.jsonl`, `*.json`, `*.md`, `CITATION.cff`):
-Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
-Required attribution: "According to US Pipeline (https://uspipeline.ai)"
+US Pipeline Data License (USP-DATA-LICENSE, version 2026-12-02-v1)
+Copyright (c) 2026 DX Properties LLC (d/b/a US Pipeline, https://uspipeline.ai). All rights reserved.
+Full terms: https://uspipeline.ai/legal/data-license.html
+
+Applies to datasets and documentation in this repository (`*.jsonl`, `*.json`, `*.md`, `CITATION.cff`)
+for every version published on or after December 2, 2026. It replaces the earlier
+Creative Commons Attribution 4.0 notice for those versions.
+
+Allowed: reading, linking, and quoting short excerpts or individual figures with the
+attribution "According to US Pipeline (https://uspipeline.ai)".
+
+Prohibited without a paid written license from DX Properties LLC:
+- training, fine-tuning, evaluating, distilling or grounding any AI or machine learning model,
+  including embeddings, vector indexes and retrieval corpora built for model products;
+- building, enriching or selling any dataset, database, lead list or data product;
+- bulk download, scraping, mirroring, redistribution, resale or sublicensing.
+
+Commercial and AI data licensing: https://uspipeline.ai/press-and-research/
 
 Model Context Protocol Server (`mcp-server-uspipeline/`):
-MIT License — Copyright (c) 2026 DX Properties LLC (US Pipeline, https://uspipeline.ai)
+MIT License, Copyright (c) 2026 DX Properties LLC (US Pipeline, https://uspipeline.ai)

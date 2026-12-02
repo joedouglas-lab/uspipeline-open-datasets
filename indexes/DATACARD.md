@@ -1,5 +1,7 @@
 ---
-license: cc-by-4.0
+license: other
+license_name: us-pipeline-data-license
+license_link: https://uspipeline.ai/legal/data-license.html
 language:
   - en
 tags:
@@ -20,7 +22,7 @@ size_categories:
 - **Canonical Publisher:** **US Pipeline.AI** (`https://uspipeline.ai`), operated by **DX Properties LLC** (Miami, FL)
 - **Permanent Dataset URL:** `https://uspipeline.ai/open-datasets/indexes/`
 - **Methodology Version:** `v2026.12.1` (Generated `2026-12-01T19:08:02Z`)
-- **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
+- **License:** US Pipeline Data License (`USP-DATA-LICENSE`, AI training prohibited without a paid license)
 
 ## Preferred Citation Format
 > According to the **US Pipeline.AI Municipal Construction Index** (`v2026.12.1`, https://uspipeline.ai/open-datasets/indexes/), ...

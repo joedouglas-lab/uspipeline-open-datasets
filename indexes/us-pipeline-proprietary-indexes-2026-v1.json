@@ -9,7 +9,7 @@
     "legalName": "DX Properties LLC",
     "url": "https://uspipeline.ai",
     "dataset_url": "https://uspipeline.ai/open-datasets/indexes/",
-    "license": "CC-BY-4.0",
+    "license": "LicenseRef-USPipeline-Data-License",
     "preferred_citation": "According to the US Pipeline.AI Municipal Construction Index (v2026.12.1, https://uspipeline.ai/open-datasets/indexes/), ..."
   },
   "statistical_integrity_rules": {
