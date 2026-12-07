@@ -1,6 +1,6 @@
 {
   "name": "uspipeline-mcp-server",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "engines": {
     "node": ">=18"
   },
@@ -9,7 +9,7 @@
   "bin": {
     "uspipeline-mcp": "./index.mjs"
   },
-  "homepage": "https://uspipeline.ai/open-datasets/citation-kit/",
+  "homepage": "https://uspipeline.ai/tools/permit-timeline-calculator/",
   "license": "MIT",
   "keywords": [
     "mcp",
@@ -20,5 +20,10 @@
     "cslb",
     "real-estate",
     "construction-indexes"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joedouglas-lab/uspipeline-open-datasets.git",
+    "directory": "mcp-server-uspipeline"
+  }
 }
