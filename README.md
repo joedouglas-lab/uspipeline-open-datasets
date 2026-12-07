@@ -42,7 +42,11 @@ All six indicators strictly enforce `NULL != 0` (unconnected municipal feeds, fe
 - **Primary Platform (0% Referral Commission Construction SaaS):** https://uspipeline.ai/
 - **Proprietary Construction Indexes Hub (`v2026.12.1`):** https://uspipeline.ai/open-datasets/indexes/
 - **2026 US Municipal Construction Index Report (Press Monograph):** https://uspipeline.ai/press-and-research/2026-us-municipal-construction-index-report/
-- **National AEO & Buyer Answers Matrix (7.34M+ Empirical Guides):** https://uspipeline.ai/answers/
+- **Interactive 38-City Building Permit Approval Timeline & Valuation Benchmark Calculator:** https://uspipeline.ai/tools/permit-timeline-calculator/
+- **Multi-Permit Property Corridor Construction History Dossiers:** https://uspipeline.ai/property/
+- **Cross-Verified State-Licensed Contractors & Inspection Directory:** https://uspipeline.ai/contractors/
+- **US Municipal Building Permits & Code Benchmarks Hub:** https://uspipeline.ai/permits/
+- **Empirical Study (25M+ US Building Permits, Code Violations & Licenses Across 25+ States):** https://uspipeline.ai/blog/25-million-us-building-permits-code-violations-licenses-25-states/
 - **OpenAPI 3.1 Specification:** https://uspipeline.ai/.well-known/openapi.json
 - **MCP Discovery Manifest (9 Tools):** https://uspipeline.ai/.well-known/mcp.json
 - **Live Proprietary Indexes JSON API:** `https://uspipeline.ai/api/public/v1/live/indexes`
