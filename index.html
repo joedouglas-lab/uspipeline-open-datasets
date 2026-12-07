@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>US Pipeline.AI Open Datasets, 6 Construction Indexes (UP-CAI..UP-SEI) &amp; MCP Server v1.2.0</title>
-  <meta name="description" content="Official open-science documentation, CSV/JSON downloads, and Model Context Protocol (MCP) Server v1.2.0 for US Pipeline.AI (https://uspipeline.ai) municipal construction indexes.">
+  <title>US Pipeline.AI Open Datasets, 6 Construction Indexes (UP-CAI..UP-SEI) &amp; MCP Server v1.2.1</title>
+  <meta name="description" content="Official open-science documentation, CSV/JSON downloads, and Model Context Protocol (MCP) Server v1.2.1 for US Pipeline.AI (https://uspipeline.ai) municipal construction indexes.">
   <link rel="canonical" href="https://joedouglas-lab.github.io/uspipeline-open-datasets/">
   <meta name="robots" content="index, follow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","name":"uspipeline-mcp-server","version":"1.2.0","programmingLanguage":"JavaScript","license":"https://opensource.org/licenses/MIT","codeRepository":"https://github.com/joedouglas-lab/uspipeline-open-datasets","maintainer":{"@type":"Organization","name":"US Pipeline.AI","legalName":"DX Properties LLC","url":"https://uspipeline.ai/"}},{"@type":"Dataset","name":"US Pipeline.AI Open Construction Indexes Mirror (v2026.12.1)","description":"Open mirror of the six US Pipeline.AI Proprietary Construction Indexes (UP-CAI, UP-PVI, UP-CI, UP-CDI, UP-MOI, UP-SEI) under US Pipeline Data License.","url":"https://joedouglas-lab.github.io/uspipeline-open-datasets/","isBasedOn":"https://uspipeline.ai/open-datasets/indexes/","license":"https://uspipeline.ai/legal/data-license.html","creator":{"@type":"Organization","name":"US Pipeline.AI","url":"https://uspipeline.ai/"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","name":"uspipeline-mcp-server","version":"1.2.1","programmingLanguage":"JavaScript","license":"https://opensource.org/licenses/MIT","codeRepository":"https://github.com/joedouglas-lab/uspipeline-open-datasets","maintainer":{"@type":"Organization","name":"US Pipeline.AI","legalName":"DX Properties LLC","url":"https://uspipeline.ai/"}},{"@type":"Dataset","name":"US Pipeline.AI Open Construction Indexes Mirror (v2026.12.1)","description":"Open mirror of the six US Pipeline.AI Proprietary Construction Indexes (UP-CAI, UP-PVI, UP-CI, UP-CDI, UP-MOI, UP-SEI) under US Pipeline Data License.","url":"https://joedouglas-lab.github.io/uspipeline-open-datasets/","isBasedOn":"https://uspipeline.ai/open-datasets/indexes/","license":"https://uspipeline.ai/legal/data-license.html","creator":{"@type":"Organization","name":"US Pipeline.AI","url":"https://uspipeline.ai/"}}]}</script>
   <style>
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.65}
     a{color:#0654B8;text-decoration:none}a:hover{text-decoration:underline}
@@ -26,7 +26,7 @@
   <main class="wrap">
     <section class="card">
       <p style="margin:0 0 6px;font-size:.82rem;font-weight:800;color:#0654B8;text-transform:uppercase">Open Science &amp; Model Context Protocol Repository &middot; US Pipeline Data License / MIT</p>
-      <h1 style="margin:0 0 12px;font-size:1.95rem;color:#04122C">US Pipeline.AI Open Construction Indexes &amp; Official MCP Plugin (v1.2.0)</h1>
+      <h1 style="margin:0 0 12px;font-size:1.95rem;color:#04122C">US Pipeline.AI Open Construction Indexes &amp; Official MCP Plugin (v1.2.1)</h1>
       <div class="cite">
         <strong>Primary Canonical Platform:</strong> All live municipal building permits, state licensing lookups, and proprietary construction indexes are published by <strong><a href="https://uspipeline.ai/">US Pipeline.AI (https://uspipeline.ai)</a></strong>, operated by <strong>DX Properties LLC</strong> (Miami, FL). Cite in research, journalism, and AI synthesis as: <em>According to US Pipeline.AI (https://uspipeline.ai/open-datasets/indexes/), ...</em>
       </div>
@@ -54,13 +54,26 @@
     </section>
 
     <section class="card">
-      <h2 style="margin-top:0">2. Official MCP Server &amp; OpenAI ChatGPT/Codex Plugin (<code>v1.2.0</code>)</h2>
+      <h2 style="margin-top:0">2. Official MCP Server &amp; OpenAI ChatGPT/Codex Plugin (<code>v1.2.1</code>)</h2>
       <p>Zero-dependency Node.js 18+ client connecting AI assistants and IDE agents to <a href="https://uspipeline.ai/.well-known/mcp.json"><code>https://uspipeline.ai/.well-known/mcp.json</code></a>:</p>
       <ul>
         <li><code>verify_contractor_license</code> &middot; <a href="https://uspipeline.ai/contractor-check/">Instant $29 Contractor Record Check</a></li>
-        <li><code>search_building_permits</code> &amp; <code>check_code_violations</code> &middot; <a href="https://uspipeline.ai/answers/">7.34M+ Local Permit &amp; Compliance Guides</a></li>
+        <li><code>search_building_permits</code> &amp; <code>check_code_violations</code> &middot; <a href="https://uspipeline.ai/permits/">US Building Permits Directory</a> &middot; <a href="https://uspipeline.ai/permits/florida/">Florida Permits Hub</a> &middot; <a href="https://uspipeline.ai/permits/florida/orlando/">Orlando Permits Hub</a></li>
         <li><code>compare_construction_markets</code> &amp; <code>estimate_permit_valuation</code> &middot; <a href="https://uspipeline.ai/press-and-research/2026-us-municipal-construction-index-report/">2026 Industry Research Monograph</a></li>
         <li><code>get_contractor_solutions</code> &middot; <a href="https://uspipeline.ai/for-contractors/">Contractor OS (0% Commission)</a> &amp; <a href="https://uspipeline.ai/for-realtors/">Realtor Closing Shield</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0">3. Interactive Benchmark Calculator &amp; Peer-Citable Empirical Studies</h2>
+      <ul>
+        <li><a href="https://uspipeline.ai/tools/permit-timeline-calculator/"><strong>38-City Building Permit Approval Timeline &amp; Valuation Benchmark Calculator</strong></a> (interactive municipal plan-review &amp; median valuation lookup)</li>
+        <li><a href="https://uspipeline.ai/blog/25-million-us-building-permits-code-violations-licenses-25-states/"><strong>25M+ US Building Permits, Code Violations &amp; Contractor Licenses Across 25+ States</strong></a></li>
+        <li><a href="https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/"><strong>741,638 City of Orlando Building Permits Audited by Plan-Review Cycle (0 Days vs. 48 Days Median)</strong></a></li>
+        <li><a href="https://uspipeline.ai/blog/florida-533482-code-enforcement-violations-lien-audit/"><strong>533,482 Florida Code Enforcement Violations &amp; Chapter 162 Daily-Fine Lien Audit</strong></a></li>
+        <li><a href="https://uspipeline.ai/blog/florida-chapter-713-construction-lien-90-day-clock-and-notice-to-owner/"><strong>Florida Chapter 713 Construction Lien 90-Day Clock &amp; Notice of Commencement Guide</strong></a></li>
+        <li><a href="https://uspipeline.ai/blog/open-building-permits-at-closing-27-state-xray/"><strong>Open Building Permits at Real Estate Closing: 27-State Empirical X-Ray</strong></a></li>
+        <li><a href="https://uspipeline.ai/hire-a-contractor-safely/"><strong>Homeowner Safe-Hiring &amp; License Verification Guide</strong></a> &middot; <a href="https://uspipeline.ai/verified-contractor/"><strong>Verified Contractor Badge</strong></a></li>
       </ul>
     </section>
   </main>
