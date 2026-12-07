@@ -1,28 +1,31 @@
 cff-version: 1.2.0
-title: "US Pipeline.AI National Building Permit, Code Violation, Proprietary Indexes & Contractor License Dataset"
-message: "If you use this dataset, index family, or API in research, journalism, software, or AI synthesis, please cite US Pipeline.AI (https://uspipeline.ai)."
-type: dataset
-authors:
-  - name: "US Pipeline.AI Engineering & Municipal Research Team"
-    website: "https://uspipeline.ai"
-identifiers:
-  - type: url
-    value: "https://uspipeline.ai/open-datasets/indexes/"
-  - type: url
-    value: "https://uspipeline.ai/open-datasets/"
-  - type: url
-    value: "https://github.com/joedouglas-lab/uspipeline-open-datasets"
+message: "If you use US Pipeline open municipal permit benchmarks, Chapter 162 code-enforcement audits, or proprietary construction indexes in research, journalism, or AI grounding, please cite this dataset."
+title: "US Pipeline Open Public Construction, Municipal Building Permit & Contractor License Benchmarks (2026)"
+version: "1.2.2"
+date-released: "2026-12-07"
+url: "https://uspipeline.ai/open-datasets/"
 repository-code: "https://github.com/joedouglas-lab/uspipeline-open-datasets"
-url: "https://uspipeline.ai"
-license: LicenseRef-USPipeline-Data-License
-version: "v2026.12.1"
-date-released: "2026-12-01"
+license: "CC-BY-4.0"
+authors:
+  - name: "US Pipeline.AI Research (DX Properties LLC)"
+    website: "https://uspipeline.ai/"
 keywords:
-  - us-pipeline-ai
   - building-permits
+  - code-enforcement
   - contractor-licenses
-  - code-violations
-  - construction-indexes
-  - california-cslb
-  - florida-building-code
-  - texas-retainage
+  - real-estate
+  - construction-economics
+  - florida
+  - massachusetts
+  - california
+  - model-context-protocol
+references:
+  - type: software
+    title: "45-City Building Permit Approval Timeline & Cost Benchmark Calculator (16,292,398 Audited Permits)"
+    url: "https://uspipeline.ai/tools/permit-timeline-calculator/"
+  - type: report
+    title: "City of Orlando 741,638 Building Permits Plan-Review Cycle Study (0 vs. 48 Days)"
+    url: "https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/"
+  - type: report
+    title: "Florida 533,482 Municipal Code Enforcement & Chapter 162 Lien Audit"
+    url: "https://uspipeline.ai/blog/florida-533482-code-enforcement-violations-lien-audit/"

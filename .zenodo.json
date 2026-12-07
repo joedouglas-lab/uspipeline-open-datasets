@@ -1,36 +1,53 @@
 {
-  "title": "US Pipeline.AI Proprietary Municipal Construction, Valuation, Compliance & Electrification Indexes (v2026.12.1)",
+  "title": "US Pipeline Open Public Construction, Municipal Building Permit & Contractor License Benchmarks (2026)",
   "upload_type": "dataset",
-  "publication_date": "2026-12-01",
-  "version": "v2026.12.1",
-  "license": "other-closed",
+  "publication_date": "2026-12-07",
+  "version": "1.2.2",
+  "license": "cc-by-4.0",
   "access_right": "open",
+  "description": "Normalized US municipal building permit approval timeline benchmarks (16,292,398 audited permits across 45 US cities), Florida Chapter 162 code-enforcement & lien audit aggregates (533,482 records), City of Orlando plan-review cycle benchmarks (741,638 dated permits: 0-day single-pass median vs. 48-calendar-day cycle 2+ post-2020 median), and six standardized US Pipeline Proprietary Construction Indexes (UP-PVI, UP-CDI, UP-SEI, UP-CAI, UP-MOI, UP-CI). Unvalued municipal records preserve null rather than $0 (Blank != Zero Policy); residential parcel addresses use 100-Block corridor masking.",
   "creators": [
     {
-      "name": "US Pipeline.AI Engineering & Municipal Research Team",
-      "affiliation": "DX Properties LLC (https://uspipeline.ai)"
+      "name": "US Pipeline.AI Research (DX Properties LLC)",
+      "affiliation": "US Pipeline.AI"
     }
   ],
-  "description": "Six reproducible construction intelligence indexes (UP-CAI, UP-PVI, UP-CI, UP-CDI, UP-MOI, UP-SEI) derived from verified US municipal building permits, municipal code-enforcement cases, and 2.01M+ state contractor licenses, strictly enforcing NULL != 0 and 100-block privacy masking.",
   "keywords": [
-    "US Pipeline.AI",
     "building permits",
-    "contractor licensing",
-    "construction activity index",
-    "permit valuation index",
-    "solar adoption",
-    "code enforcement"
+    "construction benchmarks",
+    "contractor licenses",
+    "code enforcement",
+    "real estate due diligence",
+    "Florida Chapter 162",
+    "Massachusetts 780 CMR",
+    "urban economics",
+    "MCP"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://uspipeline.ai/open-datasets/indexes/",
-      "relation": "isIdenticalTo",
-      "scheme": "url"
+      "identifier": "https://uspipeline.ai/open-datasets/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
     },
     {
-      "identifier": "https://github.com/joedouglas-lab/uspipeline-open-datasets",
+      "identifier": "https://uspipeline.ai/open-datasets/indexes/",
       "relation": "isSupplementTo",
-      "scheme": "url"
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://uspipeline.ai/tools/permit-timeline-calculator/",
+      "relation": "isCompiledBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://uspipeline.ai/blog/florida-533482-code-enforcement-violations-lien-audit/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
     }
   ]
 }
