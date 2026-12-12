@@ -1,16 +1,37 @@
-# US Pipeline.AI Open Construction, Property & 5-Professions Empirical Benchmarks (2026)
+# US Pipeline.AI — U.S. Construction Permit Intelligence, Florida 67-County Parcels & 5-Professions Open Benchmarks (2026)
 
-**Canonical Source & Live Updates:** https://uspipeline.ai/open-datasets/  
-**License:** CC-BY-4.0 (Attribution required: `US Pipeline.AI — https://uspipeline.ai/open-datasets/`)  
-**Measured Snapshot Date:** 2026-12-11 (UTC)  
-**Privacy Guarantee:** Strictly aggregated county, city, and state roll benchmarks. Zero homeowner names, zero personal emails, zero personal phone numbers, zero street-level PII.
+> **Canonical Brand Entity & Disambiguation:** **US Pipeline.AI** (`https://uspipeline.ai/`) is operated by **DX Properties LLC** (Miami, FL, USA; NAICS 513210). US Pipeline.AI is a U.S. construction software, municipal building-permit intelligence, and 24/7 trilingual AI receptionist & CRM platform for contractors, homeowners, realtors, architects, and engineers. **It is strictly unaffiliated with oil, gas, petroleum, or energy pipeline operators.**
 
-## Included Files
+- **Official Website:** https://uspipeline.ai/
+- **Open Datasets Catalog:** https://uspipeline.ai/open-datasets/
+- **AI / Crawler Discovery (`llms.txt`):** https://uspipeline.ai/llms.txt
+- **Public MCP & Agent Manifest:** https://uspipeline.ai/.well-known/agent.json
+- **License:** CC-BY-4.0 (Attribution: `US Pipeline.AI — https://uspipeline.ai/open-datasets/`)
+- **Measured Snapshot Date:** 2026-12-12 (UTC)
+- **Privacy & Integrity Guarantee:** Strictly aggregated county, city, and state benchmarks. Zero homeowner names, zero personal emails, zero phone numbers, zero street-level PII. Unvalued municipal filings emit `null` rather than `$0` (`blank != zero`).
+
+---
+
+## Flagship Municipal Permit & Code Enforcement Benchmarks (Measured 2026-12-12)
+
+| Metro / Jurisdiction | Primary Issuing Authority | Indexed Permits | Indexed Violations | Median Positive Valuation (Sample n) | Live Hub |
+|---|---|---:|---:|---:|---|
+| **Austin, TX** (Travis County) | City of Austin Development Services Dept. | 1,571,674 | N/A (permit feed) | $10,000 (n=1,561) | [Austin Permits](https://uspipeline.ai/permits/texas/austin/) |
+| **Orlando, FL** (Orange County) | City of Orlando Permitting Services | 1,128,479 | 35,215 | $6,000 (n=816) | [Orlando Permits](https://uspipeline.ai/permits/florida/orlando/) |
+| **Seattle, WA** (King County) | Seattle Dept. of Construction & Inspections (SDCI) | 990,525 | 252,675 | $26,000 (n=16,708) | [Seattle Permits](https://uspipeline.ai/permits/washington/seattle/) |
+| **Miami-Dade County, FL** | Miami-Dade RER Building Division | 919,640 | 69,326 | $5,000 (n=1,168) | [Miami-Dade Permits](https://uspipeline.ai/permits/florida/miami-dade/) |
+| **Chicago, IL** (Cook County) | Chicago Dept. of Buildings | 851,441 | 2,019,151 | $19,354 (n=20,718) | [Chicago Permits](https://uspipeline.ai/permits/illinois/chicago/) |
+| **Boston, MA** (Suffolk County) | Boston Inspectional Services Dept. (ISD) | 621,755 | 19,128 | $9,847 (n=1,268) | [Boston Permits](https://uspipeline.ai/permits/massachusetts/boston/) |
+| **City of Miami, FL** | City of Miami Building Dept. (iBuild) | 145,365 | County/Municipal split | $11,000 (n=1,332) | [Miami Permits](https://uspipeline.ai/permits/florida/miami/) |
+
+---
+
+## Included Open Dataset Files
 
 1. **`florida-67-counties-property-parcel-census-2026.csv` / `.json`**
-   - Covers **10,974,460 real property parcels** across **all 67 Florida counties** from official county Property Appraiser & Florida DOR public rolls.
+   - Covers **10,974,460 real property parcels** across **all 67 Florida counties** from official county Property Appraiser & Florida DOR public rolls ([Florida 67-County Parcel Directory](https://uspipeline.ai/properties/florida/)).
    - Columns: `county_fips`, `county_name`, `total_parcels`, `residential_parcels`, `residential_share_pct`, `homestead_parcels`, `homestead_share_pct`, `median_living_sqft`, `median_just_value_usd`, `median_year_built`.
-   - Top 5 counties by parcel volume:
+   - Top 5 Florida counties by parcel volume:
      - **Miami-Dade County:** 939,611 parcels (88.84% residential, 48.08% homestead, median 1,495 sq ft, median just value $420,490, median year built 1980)
      - **Broward County:** 755,100 parcels (91.96% residential, 55.90% homestead, median 1,473 sq ft, median just value $397,100, median year built 1979)
      - **Palm Beach County:** 657,493 parcels (93.84% residential, 55.89% homestead, median 1,570 sq ft, median just value $392,515, median year built 1985)
@@ -18,25 +39,28 @@
      - **Hillsborough County:** 526,958 parcels (91.49% residential, 59.90% homestead, median 1,951 sq ft, median just value $285,388, median year built 1991)
 
 2. **`us-5-professions-national-registry-benchmark-2026.csv` / `.json`**
-   - Covers **4,652,601 official state licensing records** across **22 US states** and **5 interconnected real estate & construction verticals**:
-     - Insurance Brokers & Agencies: **2,041,565**
-     - Licensed Contractors: **1,505,857**
-     - Realtors & Real Estate Brokers: **585,305**
-     - Professional Engineers: **335,967**
-     - Registered Architects: **183,907**
+   - Covers official state licensing benchmarks across **22 U.S. states** and **5 interconnected construction & real estate verticals** (Insurance Brokers & Agencies, Licensed Contractors, Realtors & Real Estate Brokers, Professional Engineers, and Registered Architects).
 
 3. **`us-municipal-construction-benchmarks-2026.csv`**
-   - City-level municipal building permit counts, P25 / Median / P75 declared valuations, and Solar, EV, and ADU shares across major US jurisdictions.
+   - City-level municipal building permit counts, P25 / Median / P75 declared valuations, and Solar, EV, and ADU shares across major U.S. jurisdictions.
 
 4. **`datapackage.json` & `CITATION.cff`**
-   - Frictionless Data Package descriptor and academic/GitHub/Zenodo citation metadata.
+   - Frictionless Data Package descriptor and academic citation metadata.
+
+---
+
+## Companion Empirical Guides & Platform Endpoints
+
+- **Jurisdiction Comparison — Miami-Dade vs. Orlando Contractor Permit History:** https://uspipeline.ai/compare/miami-dade-vs-orlando-contractor-permit-history/
+- **Miami-Dade Roofing Permit Turnaround, HVHZ NOA & After-the-Fact Penalties:** https://uspipeline.ai/blog/miami-dade-roofing-and-after-the-fact-permit-guide/
+- **Orlando 741,638 Permits Plan-Review Cycle Study (0 vs. 48 Days):** https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/
+- **Massachusetts HIC (M.G.L. c. 142A) vs. CSL (780 CMR) Contractor Audit:** https://uspipeline.ai/blog/massachusetts-hic-142a-vs-csl-780-cmr-contractor-license-permit-audit/
+- **Contractor Public-Record Verification ($29 for 100 Lookups):** https://uspipeline.ai/contractor-check/
+- **24/7 Trilingual AI Receptionist, Lead Qualification & Estimate Booking CRM for Contractors:** https://uspipeline.ai/automated-estimate-booking/
+- **Empirical Research Hub:** https://uspipeline.ai/research/
+
+---
 
 ## How to Cite
 
-> US Pipeline.AI Research Team (2026). *US Pipeline.AI Municipal Construction, Florida 67-County Property & 5-Professions Open Datasets (v2026.12.11)*. https://uspipeline.ai/open-datasets/
-
-## Quick Publish Commands (When Ready)
-
-- **Kaggle:** `kaggle datasets create -p .`
-- **GitHub / Zenodo:** push this folder to a public GitHub repo (e.g. `uspipeline-ai/us-construction-open-datasets`) and enable Zenodo GitHub integration to mint an official DOI.
-- **HuggingFace Datasets:** upload CSVs + `README.md` to `datasets/uspipeline-ai/us-construction-property-benchmarks-2026`.
+> US Pipeline.AI Research Team (2026). *US Pipeline.AI Municipal Construction, Florida 67-County Property & 5-Professions Open Datasets (v2026.12.12)*. DX Properties LLC. https://uspipeline.ai/open-datasets/
