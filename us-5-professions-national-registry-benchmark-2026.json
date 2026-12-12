@@ -1,0 +1,326 @@
+{
+  "schema": "uspipeline.open_dataset.5_professions_benchmark.v1",
+  "title": "US 5-Professions Real Estate & Construction License Registry Benchmark (2026)",
+  "publisher": "US Pipeline.AI (https://uspipeline.ai)",
+  "license": "CC-BY-4.0 (Attribution required: US Pipeline.AI, https://uspipeline.ai/open-datasets/)",
+  "measured_at_utc": "2026-12-11T05:14:27Z",
+  "states_covered": 22,
+  "total_professionals": 4652601,
+  "totals_by_profession": {
+    "insurance_broker": 2041565,
+    "contractor": 1505857,
+    "realtor": 585305,
+    "engineer": 335967,
+    "architect": 183907
+  },
+  "state_vertical_breakdown": [
+    {
+      "state_code": "FL",
+      "profession_vertical": "insurance_broker",
+      "total_records": 1079859,
+      "active_records": 1079598,
+      "active_share_pct": 99.98
+    },
+    {
+      "state_code": "TX",
+      "profession_vertical": "insurance_broker",
+      "total_records": 961181,
+      "active_records": 961181,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "TX",
+      "profession_vertical": "realtor",
+      "total_records": 328317,
+      "active_records": 187683,
+      "active_share_pct": 57.17
+    },
+    {
+      "state_code": "CT",
+      "profession_vertical": "contractor",
+      "total_records": 290091,
+      "active_records": 59356,
+      "active_share_pct": 20.46
+    },
+    {
+      "state_code": "CA",
+      "profession_vertical": "contractor",
+      "total_records": 241715,
+      "active_records": 235323,
+      "active_share_pct": 97.36
+    },
+    {
+      "state_code": "TX",
+      "profession_vertical": "contractor",
+      "total_records": 185945,
+      "active_records": 185945,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "NY",
+      "profession_vertical": "realtor",
+      "total_records": 145989,
+      "active_records": 145989,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "FL",
+      "profession_vertical": "contractor",
+      "total_records": 141800,
+      "active_records": 110819,
+      "active_share_pct": 78.15
+    },
+    {
+      "state_code": "NY",
+      "profession_vertical": "contractor",
+      "total_records": 120720,
+      "active_records": 40496,
+      "active_share_pct": 33.55
+    },
+    {
+      "state_code": "WA",
+      "profession_vertical": "contractor",
+      "total_records": 113742,
+      "active_records": 85452,
+      "active_share_pct": 75.13
+    },
+    {
+      "state_code": "CA",
+      "profession_vertical": "engineer",
+      "total_records": 112720,
+      "active_records": 101374,
+      "active_share_pct": 89.93
+    },
+    {
+      "state_code": "CO",
+      "profession_vertical": "realtor",
+      "total_records": 110999,
+      "active_records": 90708,
+      "active_share_pct": 81.72
+    },
+    {
+      "state_code": "TX",
+      "profession_vertical": "engineer",
+      "total_records": 101465,
+      "active_records": 88919,
+      "active_share_pct": 87.64
+    },
+    {
+      "state_code": "CO",
+      "profession_vertical": "contractor",
+      "total_records": 97772,
+      "active_records": 41927,
+      "active_share_pct": 42.88
+    },
+    {
+      "state_code": "CO",
+      "profession_vertical": "architect",
+      "total_records": 89243,
+      "active_records": 45418,
+      "active_share_pct": 50.89
+    },
+    {
+      "state_code": "OR",
+      "profession_vertical": "contractor",
+      "total_records": 84333,
+      "active_records": 84333,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "IL",
+      "profession_vertical": "engineer",
+      "total_records": 83423,
+      "active_records": 29205,
+      "active_share_pct": 35.01
+    },
+    {
+      "state_code": "IL",
+      "profession_vertical": "contractor",
+      "total_records": 49389,
+      "active_records": 28346,
+      "active_share_pct": 57.39
+    },
+    {
+      "state_code": "CA",
+      "profession_vertical": "architect",
+      "total_records": 45553,
+      "active_records": 25944,
+      "active_share_pct": 56.95
+    },
+    {
+      "state_code": "PA",
+      "profession_vertical": "contractor",
+      "total_records": 44772,
+      "active_records": 12046,
+      "active_share_pct": 26.91
+    },
+    {
+      "state_code": "CT",
+      "profession_vertical": "engineer",
+      "total_records": 36080,
+      "active_records": 15062,
+      "active_share_pct": 41.75
+    },
+    {
+      "state_code": "UT",
+      "profession_vertical": "contractor",
+      "total_records": 33488,
+      "active_records": 33488,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "DE",
+      "profession_vertical": "contractor",
+      "total_records": 28825,
+      "active_records": 20274,
+      "active_share_pct": 70.33
+    },
+    {
+      "state_code": "MA",
+      "profession_vertical": "contractor",
+      "total_records": 22184,
+      "active_records": 19145,
+      "active_share_pct": 86.3
+    },
+    {
+      "state_code": "TX",
+      "profession_vertical": "architect",
+      "total_records": 21598,
+      "active_records": 21598,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "DC",
+      "profession_vertical": "contractor",
+      "total_records": 20654,
+      "active_records": 6010,
+      "active_share_pct": 29.1
+    },
+    {
+      "state_code": "CT",
+      "profession_vertical": "architect",
+      "total_records": 16233,
+      "active_records": 5879,
+      "active_share_pct": 36.22
+    },
+    {
+      "state_code": "MD",
+      "profession_vertical": "contractor",
+      "total_records": 12826,
+      "active_records": 12826,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "DE",
+      "profession_vertical": "architect",
+      "total_records": 7484,
+      "active_records": 2770,
+      "active_share_pct": 37.01
+    },
+    {
+      "state_code": "MO",
+      "profession_vertical": "contractor",
+      "total_records": 5164,
+      "active_records": 5164,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "RI",
+      "profession_vertical": "contractor",
+      "total_records": 4733,
+      "active_records": 1497,
+      "active_share_pct": 31.63
+    },
+    {
+      "state_code": "IL",
+      "profession_vertical": "architect",
+      "total_records": 3793,
+      "active_records": 1453,
+      "active_share_pct": 38.31
+    },
+    {
+      "state_code": "OH",
+      "profession_vertical": "contractor",
+      "total_records": 3481,
+      "active_records": 3481,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "KY",
+      "profession_vertical": "contractor",
+      "total_records": 3228,
+      "active_records": 3228,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "DE",
+      "profession_vertical": "engineer",
+      "total_records": 1183,
+      "active_records": 622,
+      "active_share_pct": 52.58
+    },
+    {
+      "state_code": "CO",
+      "profession_vertical": "engineer",
+      "total_records": 975,
+      "active_records": 57,
+      "active_share_pct": 5.85
+    },
+    {
+      "state_code": "LA",
+      "profession_vertical": "contractor",
+      "total_records": 855,
+      "active_records": 855,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "TN",
+      "profession_vertical": "insurance_broker",
+      "total_records": 524,
+      "active_records": 524,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "NC",
+      "profession_vertical": "contractor",
+      "total_records": 140,
+      "active_records": 126,
+      "active_share_pct": 90.0
+    },
+    {
+      "state_code": "WA",
+      "profession_vertical": "engineer",
+      "total_records": 118,
+      "active_records": 118,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "MA",
+      "profession_vertical": "engineer",
+      "total_records": 3,
+      "active_records": 0,
+      "active_share_pct": 0.0
+    },
+    {
+      "state_code": "WA",
+      "profession_vertical": "architect",
+      "total_records": 2,
+      "active_records": 2,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "MA",
+      "profession_vertical": "architect",
+      "total_records": 1,
+      "active_records": 1,
+      "active_share_pct": 100.0
+    },
+    {
+      "state_code": "MA",
+      "profession_vertical": "insurance_broker",
+      "total_records": 1,
+      "active_records": 1,
+      "active_share_pct": 100.0
+    }
+  ]
+}

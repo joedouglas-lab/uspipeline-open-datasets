@@ -1,0 +1,41 @@
+state_code,city,county,authority,indexed_permits,indexed_code_violations,sample_analyzed,valued_permits_n,p25_valuation_usd,median_valuation_usd,p75_valuation_usd,solar_share_pct,ev_share_pct,adu_share_pct,city_hub_url
+CA,Los Angeles,Los Angeles County,LADBS Code Enforcement Bureau,1715305,858155,25000,5855,3200.0,5700.0,11400.0,9.03,2.36,1.35,https://uspipeline.ai/cost-and-contractors/california/los-angeles/
+TX,Austin,Travis County,City of Austin Development Services Department,1574807,0,25000,1561,2000.0,10000.0,79000.0,1.05,1.4,0.54,https://uspipeline.ai/cost-and-contractors/texas/austin/
+FL,Orlando,Orange County,City of Orlando Permitting Services Division,1128959,35215,25000,817,2500.0,6000.0,19500.0,0.02,0.0,0.04,https://uspipeline.ai/cost-and-contractors/florida/orlando/
+CA,San Francisco,San Francisco County,San Francisco Department of Building Inspection (DBI),1106118,131935,25000,21,,,,0.18,1.58,0.8,https://uspipeline.ai/cost-and-contractors/california/san-francisco/
+WA,Seattle,King County,Seattle Department of Construction and Inspections (SDCI — Code Compliance),990525,252675,25000,16708,9500.0,26000.0,160000.0,0.39,2.1,1.25,https://uspipeline.ai/cost-and-contractors/washington/seattle/
+FL,Miami-Dade County,Miami-Dade County,Miami-Dade RER Building Division,919640,69326,1500,1168,5000.0,5000.0,30000.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/florida/miami-dade/
+IL,Chicago,Cook County,City of Chicago Department of Buildings — Inspections,851865,2037527,25000,20718,5000.0,19354.0,61154.0,5.66,0.09,0.3,https://uspipeline.ai/cost-and-contractors/illinois/chicago/
+FL,Cape Coral,Lee County,City of Cape Coral EnerGov Permitting Division,831540,0,25000,23455,4625.0,7664.0,12700.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/florida/cape-coral/
+MO,Kansas City,Jackson County,Kansas City Neighborhoods and Housing Services — Property Violations,680565,153080,25000,22972,2852.0,8100.0,33405.0,2.48,0.42,0.09,https://uspipeline.ai/cost-and-contractors/missouri/kansas-city/
+CA,LA County Unincorporated,Los Angeles County,Los Angeles County Public Works / Regional Planning (EPIC-LA),666230,0,25000,0,,,,1.34,0.07,6.03,https://uspipeline.ai/cost-and-contractors/california/los-angeles-county/
+MA,Boston,Suffolk County,Boston Inspectional Services Department (ISD),621755,19128,1500,1268,3352.0,9847.0,33600.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/massachusetts/boston/
+NY,New York City,New York,NYC Department of Buildings / OATH ECB Enforcement,579315,4323285,25000,20763,10000.0,38000.0,127578.0,3.36,0.12,0.1,https://uspipeline.ai/cost-and-contractors/new-york/new-york-city/
+MD,Montgomery County,Montgomery County,Montgomery County Department of Housing and Community Affairs,553709,423056,25000,15244,9000.0,31251.0,160000.0,3.09,1.0,0.6,https://uspipeline.ai/cost-and-contractors/maryland/montgomery-county/
+NC,Wilmington,New Hanover County,New Hanover County & City of Wilmington Building Safety,490224,0,25000,7034,41185.0,135000.0,250000.0,0.31,0.12,0.03,https://uspipeline.ai/cost-and-contractors/north-carolina/wilmington/
+LA,New Orleans,Orleans Parish,City of New Orleans Code Enforcement and Hearings Bureau,466492,274338,25000,14741,3000.0,11819.0,45964.0,2.32,0.31,0.01,https://uspipeline.ai/cost-and-contractors/louisiana/new-orleans/
+MD,Prince Georges County,Prince George's County,"Prince George's County Department of Permitting, Inspections and Enforcement (DPIE)",458524,0,25000,10332,4034.0,9600.0,38540.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/maryland/prince-georges-county/
+HI,Honolulu,Honolulu County,City and County of Honolulu Department of Planning and Permitting (DPP),432012,0,25000,23307,6000.0,25000.0,100000.0,14.02,0.0,0.0,https://uspipeline.ai/cost-and-contractors/hawaii/honolulu/
+TX,Dallas,Dallas County,City of Dallas Code Compliance Services,398614,712998,25000,5973,3013.0,10017.0,52735.0,0.01,0.0,0.0,https://uspipeline.ai/cost-and-contractors/texas/dallas/
+CA,Sacramento,Sacramento County,City of Sacramento Community Development Department,218433,0,25000,24231,4500.0,10500.0,22000.0,9.6,1.17,1.16,https://uspipeline.ai/cost-and-contractors/california/sacramento/
+MI,Detroit,Wayne County,Detroit BSEED & Department of Administrative Hearings,172310,915747,25000,12820,5000.0,11000.0,24555.0,0.91,0.14,0.01,https://uspipeline.ai/cost-and-contractors/michigan/detroit/
+OH,Cincinnati,Hamilton County,City of Cincinnati Property Maintenance Code Enforcement,164608,625604,25000,16714,3810.0,8500.0,22000.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/ohio/cincinnati/
+AZ,Mesa,Maricopa County,City of Mesa Code Compliance Division,156881,83284,25000,8701,250824.0,402444.0,562342.0,0.0,0.0,0.15,https://uspipeline.ai/cost-and-contractors/arizona/mesa/
+FL,Miami,Miami-Dade County,City of Miami Building Department,145365,0,1500,1332,4896.0,11000.0,30000.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/florida/miami/
+LA,Baton Rouge,East Baton Rouge Parish,East Baton Rouge Department of Development — Permits & Inspections,144685,0,25000,13963,4000.0,15000.0,72893.0,0.84,0.26,0.02,https://uspipeline.ai/cost-and-contractors/louisiana/baton-rouge/
+MA,Cambridge,Middlesex County,City of Cambridge Inspectional Services Department (ISD),130984,4633,25000,17365,11000.0,30000.0,120800.0,3.06,0.06,0.04,https://uspipeline.ai/cost-and-contractors/massachusetts/cambridge/
+VA,Norfolk,City of Norfolk,City of Norfolk Division of Neighborhood Quality,129092,46708,25000,0,,,,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/virginia/norfolk/
+DC,Washington,District of Columbia,District of Columbia Department of Buildings (DOB),94048,0,25000,0,,,,4.33,0.05,0.2,https://uspipeline.ai/cost-and-contractors/district-of-columbia/washington/
+RI,Providence,Providence County,City of Providence Department of Inspections and Standards,80839,0,25000,17712,1500.0,4200.0,8900.0,0.4,0.0,0.0,https://uspipeline.ai/cost-and-contractors/rhode-island/providence/
+MA,Somerville,Middlesex County,City of Somerville Inspectional Services Department (ISD),77948,0,25000,0,,,,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/massachusetts/somerville/
+MA,Framingham,Middlesex County,City of Framingham Inspectional Services Division,62903,6870,25000,10033,5000.0,10845.0,25000.0,6.12,0.11,0.0,https://uspipeline.ai/cost-and-contractors/massachusetts/framingham/
+CA,Roseville,Placer County,City of Roseville Development Services — Building Division,48000,0,25000,24878,2400.0,3000.0,25000.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/california/roseville/
+FL,Pinellas County,Pinellas County,Pinellas County Building Services,47302,0,1500,1088,3000.0,6510.0,18400.0,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/florida/pinellas-county/
+CA,Corona,Riverside County,City of Corona Building Division,44654,0,25000,12371,4240.0,13790.0,39922.0,10.99,1.26,2.18,https://uspipeline.ai/cost-and-contractors/california/corona/
+CA,Marin County,Marin County,Marin County Community Development Agency — Code Enforcement,42500,479,25000,24705,5321.0,13462.0,28000.0,4.92,1.08,0.34,https://uspipeline.ai/cost-and-contractors/california/marin-county/
+CA,Beverly Hills,Los Angeles County,City of Beverly Hills Community Development Department,36853,0,25000,17228,6000.0,20000.0,80000.0,0.72,0.64,1.88,https://uspipeline.ai/cost-and-contractors/california/beverly-hills/
+CA,Sonoma County,Sonoma County,Permit Sonoma,23064,0,23064,4268,15840.0,50465.0,125297.0,12.56,0.67,2.86,https://uspipeline.ai/cost-and-contractors/california/sonoma-county/
+FL,Gainesville,Alachua County,City of Gainesville Building Inspection Department,11540,0,11540,0,,,,0.43,0.0,0.0,https://uspipeline.ai/cost-and-contractors/florida/gainesville/
+CA,Santa Monica,Los Angeles County,City of Santa Monica Building and Safety Division,1504,0,1504,0,,,,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/california/santa-monica/
+CA,Pasadena,Los Angeles County,City of Pasadena Planning & Community Development Department,774,0,774,0,,,,0.0,0.13,43.28,https://uspipeline.ai/cost-and-contractors/california/pasadena/
+IN,Greenwood,Johnson County,City of Greenwood Department of Community Development Services,251,0,251,0,,,,0.0,0.0,0.0,https://uspipeline.ai/cost-and-contractors/indiana/greenwood/

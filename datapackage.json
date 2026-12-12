@@ -1,0 +1,45 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-pipeline-construction-property-5professions-open-datasets-2026",
+  "title": "US Pipeline.AI Municipal Construction, Florida 67-County Property & 5-Professions Open Datasets (2026)",
+  "description": "Aggregated zero-PII empirical benchmarks computed directly from US Pipeline.AI's 45.3M+ public record database: 10,974,460 Florida parcels across 67 counties, 4,652,601 licensed professionals across 5 verticals in 22 states, and municipal building permit & code violation benchmarks.",
+  "version": "2026.12.11",
+  "homepage": "https://uspipeline.ai/open-datasets/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "US Pipeline.AI (DX Properties LLC)",
+      "role": "publisher",
+      "path": "https://uspipeline.ai"
+    }
+  ],
+  "resources": [
+    {
+      "name": "florida-67-counties-property-parcel-census-2026",
+      "path": "florida-67-counties-property-parcel-census-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "County-level real property roll benchmarks covering 10,974,460 Florida parcels across all 67 counties (median living sqft, median just value, homestead share, median year built; zero PII)."
+    },
+    {
+      "name": "us-5-professions-national-registry-benchmark-2026",
+      "path": "us-5-professions-national-registry-benchmark-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "State-by-profession license counts across 4,652,601 licensed contractors, realtors, insurance brokers, engineers, and architects across 22 US states."
+    },
+    {
+      "name": "us-municipal-construction-benchmarks-2026",
+      "path": "us-municipal-construction-benchmarks-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Municipal building permit counts, P25/Median/P75 valuations, solar, EV, and ADU shares across major US cities."
+    }
+  ]
+}
