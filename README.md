@@ -7,7 +7,7 @@
 - **AI / Crawler Discovery (`llms.txt`):** https://uspipeline.ai/llms.txt
 - **Public MCP & Agent Manifest:** https://uspipeline.ai/.well-known/agent.json
 - **License:** CC-BY-4.0 (Attribution: `US Pipeline.AI — https://uspipeline.ai/open-datasets/`)
-- **Measured Snapshot Date:** 2026-12-12 (UTC)
+- **Measured Snapshot Date:** 2026-12-13 (UTC)
 - **Privacy & Integrity Guarantee:** Strictly aggregated county, city, and state benchmarks. Zero homeowner names, zero personal emails, zero phone numbers, zero street-level PII. Unvalued municipal filings emit `null` rather than `$0` (`blank != zero`).
 
 ---
@@ -53,6 +53,9 @@
 
 - **Jurisdiction Comparison — Miami-Dade vs. Orlando Contractor Permit History:** https://uspipeline.ai/compare/miami-dade-vs-orlando-contractor-permit-history/
 - **Miami-Dade Roofing Permit Turnaround, HVHZ NOA & After-the-Fact Penalties:** https://uspipeline.ai/blog/miami-dade-roofing-and-after-the-fact-permit-guide/
+- **U.S. Subcontractor Permit, License & Complaint Vetting Guide (+ Public MCP/OpenAPI):** https://uspipeline.ai/blog/us-subcontractor-permit-and-license-vetting-api-guide/
+- **Austin, Chicago & Seattle Building Permit Open Datasets Benchmark (2026 Valuations):** https://uspipeline.ai/blog/austin-chicago-seattle-building-permit-open-datasets-benchmark/
+- **US Pipeline.AI vs. Field Service CRMs:** https://uspipeline.ai/compare/us-pipeline-vs-field-service-crms/
 - **Orlando 741,638 Permits Plan-Review Cycle Study (0 vs. 48 Days):** https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/
 - **Massachusetts HIC (M.G.L. c. 142A) vs. CSL (780 CMR) Contractor Audit:** https://uspipeline.ai/blog/massachusetts-hic-142a-vs-csl-780-cmr-contractor-license-permit-audit/
 - **Contractor Public-Record Verification ($29 for 100 Lookups):** https://uspipeline.ai/contractor-check/
