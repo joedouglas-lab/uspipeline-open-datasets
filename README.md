@@ -5,10 +5,25 @@
 - **Official Website:** https://uspipeline.ai/
 - **Open Datasets Catalog:** https://uspipeline.ai/open-datasets/
 - **AI / Crawler Discovery (`llms.txt`):** https://uspipeline.ai/llms.txt
-- **Public MCP & Agent Manifest:** https://uspipeline.ai/.well-known/agent.json
+- **Official MCP Streamable HTTP Server (JSON-RPC 2.0, `2025-03-26`):** https://uspipeline.ai/mcp (`https://uspipeline.ai/.well-known/mcp.json`)
+- **Verified MCP Registry Listing:** https://mcptry.com/servers/ai.uspipeline/construction-intelligence (`Security A 100/100`, `Maintained by uspipeline.ai`)
+- **A2A Agent Card & OpenAPI 3.1:** https://uspipeline.ai/.well-known/agent-card.json · https://uspipeline.ai/.well-known/openapi.json
+- **Knowledge Graph Manifest:** https://uspipeline.ai/knowledge-graph/ (`https://uspipeline.ai/llms-graph.txt` · `https://uspipeline.ai/knowledge-graph/graph.json`)
 - **License:** CC-BY-4.0 (Attribution: `US Pipeline.AI — https://uspipeline.ai/open-datasets/`)
-- **Measured Snapshot Date:** 2026-12-13 (UTC)
+- **Measured Snapshot Date:** 2026-12-17 (UTC)
 - **Privacy & Integrity Guarantee:** Strictly aggregated county, city, and state benchmarks. Zero homeowner names, zero personal emails, zero phone numbers, zero street-level PII. Unvalued municipal filings emit `null` rather than `$0` (`blank != zero`).
+
+
+---
+
+## Canonical Corpus Coverage (Measured 2026-12-17 UTC)
+
+| Corpus Layer | Measured Coverage | Live Entry Point |
+|---|---:|---|
+| **Licensed U.S. Industry Professionals** (`50 states + DC`, `152k+` city/state markets) | **8,132,141** (`2,744,102` licensed contractors · `2,726,789` insurance brokers · `1,201,190` realtors · `971,095` engineers · `327,532` architects · `158,725` lenders · `2,708` construction attorneys) | https://uspipeline.ai/pro/ |
+| **Cross-Referenced Contractors with Municipal Permit/Violation History** | **127,700** (`1,404,911` bidirectional `contractor ↔ parcel` edges) | https://uspipeline.ai/pro/florida/ |
+| **Structured Property X-Ray Parcels (`usp_property_engine`)** | **20,249,891** parcels (`25,993,734` national property records in shards) | https://uspipeline.ai/property/ |
+| **Building Permits & Code Violations (National Shards)** | **79,192,729** (`45,766,706` permits + `33,426,023` code violations) | https://uspipeline.ai/data-center/ |
 
 ---
 
@@ -58,7 +73,12 @@
 - **US Pipeline.AI vs. Field Service CRMs:** https://uspipeline.ai/compare/us-pipeline-vs-field-service-crms/
 - **Orlando 741,638 Permits Plan-Review Cycle Study (0 vs. 48 Days):** https://uspipeline.ai/blog/orlando-permit-review-cycles-0-vs-48-days-benchmark/
 - **Massachusetts HIC (M.G.L. c. 142A) vs. CSL (780 CMR) Contractor Audit:** https://uspipeline.ai/blog/massachusetts-hic-142a-vs-csl-780-cmr-contractor-license-permit-audit/
-- **Contractor Public-Record Verification ($29 for 100 Lookups):** https://uspipeline.ai/contractor-check/
+- **Contractor Public-Record Verification & Verified Vault ($19/mo annual · $29/mo monthly · $29 single unlock):** https://uspipeline.ai/contractor-check/
+- **National Property X-Ray Directory (20.25M+ Structured Parcels / 25.99M+ Property Records):** https://uspipeline.ai/property/
+- **National Licensed Industry Professionals Directory (8.13M+ Professionals / 2.74M+ Contractors across 50 States + DC):** https://uspipeline.ai/pro/
+- **Live Municipal Construction Data Center (5 Empirical Indices):** https://uspipeline.ai/data-center/
+- **Construction Forensics Newsroom (12 Verified Court & Permit Investigations):** https://uspipeline.ai/newsroom/
+- **Interactive Contractor & Homeowner Utility Tools:** https://uspipeline.ai/tools/
 - **24/7 Trilingual AI Receptionist, Lead Qualification & Estimate Booking CRM for Contractors:** https://uspipeline.ai/automated-estimate-booking/
 - **Empirical Research Hub:** https://uspipeline.ai/research/
 
