@@ -1,6 +1,6 @@
 # US Pipeline.AI — U.S. Construction Permit Intelligence, Florida 67-County Parcels & 5-Professions Open Benchmarks (2026)
 
-> **Canonical Brand Entity & Disambiguation:** **US Pipeline.AI** (`https://uspipeline.ai/`) is operated by **DX Properties LLC** (Miami, FL, USA; NAICS 513210). US Pipeline.AI is a U.S. construction software, municipal building-permit intelligence, and 24/7 trilingual AI receptionist & CRM platform for contractors, homeowners, realtors, architects, and engineers. **It is strictly unaffiliated with oil, gas, petroleum, or energy pipeline operators.**
+> **Canonical Brand Entity & Disambiguation:** **US Pipeline.AI** (`https://uspipeline.ai/`) is operated by **DX Properties LLC** (Miami, FL, USA; NAICS 513210; Wikidata [`Q142678633`](https://www.wikidata.org/wiki/Q142678633); Crunchbase [`us-pipeline-ai`](https://www.crunchbase.com/organization/us-pipeline-ai)). US Pipeline.AI is a U.S. construction software, municipal building-permit intelligence, and 24/7 trilingual AI receptionist & CRM platform for contractors, homeowners, realtors, architects, and engineers. **It is strictly unaffiliated with U.S. Pipeline, Inc. (`uspipeline.com`) or any oil, gas, petroleum, or energy midstream pipeline operator.**
 
 - **Official Website:** https://uspipeline.ai/
 - **Open Datasets Catalog:** https://uspipeline.ai/open-datasets/
@@ -31,20 +31,20 @@
 
 | Metro / Jurisdiction | Primary Issuing Authority | Indexed Permits | Indexed Violations | Median Positive Valuation (Sample n) | Live Hub |
 |---|---|---:|---:|---:|---|
-| **Austin, TX** (Travis County) | City of Austin Development Services Dept. | 1,571,674 | N/A (permit feed) | $10,000 (n=1,561) | [Austin Permits](https://uspipeline.ai/permits/texas/austin/) |
-| **Orlando, FL** (Orange County) | City of Orlando Permitting Services | 1,128,479 | 35,215 | $6,000 (n=816) | [Orlando Permits](https://uspipeline.ai/permits/florida/orlando/) |
-| **Seattle, WA** (King County) | Seattle Dept. of Construction & Inspections (SDCI) | 990,525 | 252,675 | $26,000 (n=16,708) | [Seattle Permits](https://uspipeline.ai/permits/washington/seattle/) |
-| **Miami-Dade County, FL** | Miami-Dade RER Building Division | 919,640 | 69,326 | $5,000 (n=1,168) | [Miami-Dade Permits](https://uspipeline.ai/permits/florida/miami-dade/) |
-| **Chicago, IL** (Cook County) | Chicago Dept. of Buildings | 851,441 | 2,019,151 | $19,354 (n=20,718) | [Chicago Permits](https://uspipeline.ai/permits/illinois/chicago/) |
-| **Boston, MA** (Suffolk County) | Boston Inspectional Services Dept. (ISD) | 621,755 | 19,128 | $9,847 (n=1,268) | [Boston Permits](https://uspipeline.ai/permits/massachusetts/boston/) |
-| **City of Miami, FL** | City of Miami Building Dept. (iBuild) | 145,365 | County/Municipal split | $11,000 (n=1,332) | [Miami Permits](https://uspipeline.ai/permits/florida/miami/) |
+| **Austin, TX** (Travis County) | City of Austin Development Services Dept. | 1,571,674 | N/A (permit feed) | $10,000 (n=1,561) | [Texas Property & Permit Hub](https://uspipeline.ai/property/texas/) |
+| **Orlando, FL** (Orange County) | City of Orlando Permitting Services | 1,128,479 | 35,215 | $6,000 (n=816) | [Orlando & Orange County Permit Search](https://uspipeline.ai/permit-search/florida/orlando-orange-county/) |
+| **Seattle, WA** (King County) | Seattle Dept. of Construction & Inspections (SDCI) | 990,525 | 252,675 | $26,000 (n=16,708) | [Washington Property & Permit Hub](https://uspipeline.ai/property/washington/) |
+| **Miami-Dade County, FL** | Miami-Dade RER Building Division | 919,640 | 69,326 | $5,000 (n=1,168) | [Miami-Dade RER, DERM & Fire Permits](https://uspipeline.ai/commercial-compliance/miami-dade-rer-derm-fire-suppression-permits/) |
+| **Chicago, IL** (Cook County) | Chicago Dept. of Buildings | 851,441 | 2,019,151 | $19,354 (n=20,718) | [Illinois Property & Permit Hub](https://uspipeline.ai/property/illinois/) |
+| **Boston, MA** (Suffolk County) | Boston Inspectional Services Dept. (ISD) | 621,755 | 19,128 | $9,847 (n=1,268) | [Boston Stretch Code & COMcheck Guide](https://uspipeline.ai/mass-save-contractors/boston-envelope-comcheck-stretch-code/) |
+| **City of Miami & Broward, FL** | City of Miami iBuild & Broward ePermits | 145,365 | County/Municipal split | $11,000 (n=1,332) | [Broward, Miramar & Weston Permit Search](https://uspipeline.ai/permit-search/florida/broward-miramar-weston/) |
 
 ---
 
 ## Included Open Dataset Files
 
 1. **`florida-67-counties-property-parcel-census-2026.csv` / `.json`**
-   - Covers **10,974,460 real property parcels** across **all 67 Florida counties** from official county Property Appraiser & Florida DOR public rolls ([Florida 67-County Parcel Directory](https://uspipeline.ai/properties/florida/)).
+   - Covers **10,974,460 real property parcels** across **all 67 Florida counties** from official county Property Appraiser & Florida DOR public rolls ([Florida 67-County Property X-Ray Hub](https://uspipeline.ai/property/florida/)).
    - Columns: `county_fips`, `county_name`, `total_parcels`, `residential_parcels`, `residential_share_pct`, `homestead_parcels`, `homestead_share_pct`, `median_living_sqft`, `median_just_value_usd`, `median_year_built`.
    - Top 5 Florida counties by parcel volume:
      - **Miami-Dade County:** 939,611 parcels (88.84% residential, 48.08% homestead, median 1,495 sq ft, median just value $420,490, median year built 1980)
@@ -81,6 +81,26 @@
 - **Interactive Contractor & Homeowner Utility Tools:** https://uspipeline.ai/tools/
 - **24/7 Trilingual AI Receptionist, Lead Qualification & Estimate Booking CRM for Contractors:** https://uspipeline.ai/automated-estimate-booking/
 - **Empirical Research Hub:** https://uspipeline.ai/research/
+
+### Direct Municipal Permit Search, Licensing & Contractor AI Benchmarks (2026)
+
+- **National Municipal Building Permit Search Hub:** https://uspipeline.ai/permit-search/
+  - **Orlando & Orange County, FL:** https://uspipeline.ai/permit-search/florida/orlando-orange-county/
+  - **Gainesville & Alachua County, FL:** https://uspipeline.ai/permit-search/florida/gainesville-alachua-county/
+  - **Collier County, Naples & Marco Island, FL:** https://uspipeline.ai/permit-search/florida/collier-county/
+  - **Pinellas County, St. Petersburg & Clearwater, FL:** https://uspipeline.ai/permit-search/florida/pinellas-county/
+  - **Brevard County, Palm Bay & Melbourne, FL:** https://uspipeline.ai/permit-search/florida/brevard-palm-bay/
+  - **Broward County, Miramar & Weston, FL:** https://uspipeline.ai/permit-search/florida/broward-miramar-weston/
+- **Florida DBPR Contractor License Lookup (CILB & ECLB):** https://uspipeline.ai/florida-contractor-license-lookup/
+- **Florida Wind Mitigation (OIR-B1-1802) & 4-Point Inspection Permit Guide:** https://uspipeline.ai/florida-wind-mitigation-4-point-inspection/
+- **Unpermitted Work & After-the-Fact Building Permits Resolution Guide:** https://uspipeline.ai/unpermitted-work-after-the-fact-permits/
+- **Mass Save Contractors: Verify MA HIC, CSL & Heat Pump/Insulation Permits:** https://uspipeline.ai/mass-save-contractors/
+- **Boston Envelope COMcheck & MA Stretch Energy Code (225 CMR 22/23):** https://uspipeline.ai/mass-save-contractors/boston-envelope-comcheck-stretch-code/
+- **Boston Facade Ordinance (CBC 9-9.12) & Commercial Sign Permits:** https://uspipeline.ai/commercial-compliance/boston-facade-ordinance-9-9-12-sign-permits/
+- **Miami-Dade RER, DERM & Commercial Fire Suppression Permits:** https://uspipeline.ai/commercial-compliance/miami-dade-rer-derm-fire-suppression-permits/
+- **Pool Construction Permit Radar & Exclusive Contractor Pipeline:** https://uspipeline.ai/for-contractors/pool-permit-leads/
+- **Best AI CRM & 24/7 Receptionist for Contractors (2026 Comparison Matrix):** https://uspipeline.ai/best-ai-for-contractors/
+  - [US Pipeline.AI vs. ServiceTitan & Jobber](https://uspipeline.ai/best-ai-for-contractors/vs-servicetitan-and-jobber/) · [vs. QuoteIQ & Buildertrend](https://uspipeline.ai/best-ai-for-contractors/vs-quoteiq-and-buildertrend/) · [vs. Shovels & BuildZoom](https://uspipeline.ai/best-ai-for-contractors/vs-shovels-and-buildzoom/) · [vs. Housecall Pro & Angi](https://uspipeline.ai/best-ai-for-contractors/vs-housecall-pro-and-angis-list/) · [Exclusive Contractor Leads Architecture](https://uspipeline.ai/best-ai-for-contractors/how-to-get-exclusive-contractor-leads/)
 
 ---
 
