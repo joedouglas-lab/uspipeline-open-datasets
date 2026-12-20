@@ -1,0 +1,12 @@
+state,construction_phase,total_inspections,passed_inspections,failed_inspections,fail_rate_pct
+FL,General / Other,6605,4461,1107,16.76
+FL,Final / CO,6105,3693,949,15.54
+FL,Insulation / Drywall,2026,524,120,5.92
+FL,Framing / Structural,1982,724,309,15.59
+FL,Rough General,1226,149,69,5.63
+FL,Foundation / Footing,931,503,114,12.24
+FL,Rough Plumbing,823,591,86,10.45
+FL,Roofing,810,588,93,11.48
+FL,Rough Electrical,659,438,91,13.81
+FL,Rough Mechanical / HVAC,223,147,39,17.49
+FL,Code / Compliance,1,0,0,0.0

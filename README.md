@@ -107,3 +107,20 @@
 ## How to Cite
 
 > US Pipeline.AI Research Team (2026). *US Pipeline.AI Municipal Construction, Florida 67-County Property & 5-Professions Open Datasets (v2026.12.12)*. DX Properties LLC. https://uspipeline.ai/open-datasets/
+
+<!-- USP_2026_V4_STUDIES_START -->
+## 2026 Empirical Construction Data Studies (Updated 2026-12-20)
+
+Open CSV benchmarks generated from audited public U.S. municipal permits, building inspections, architect/engineer plan reviews, and building court dockets (`167,053` cross-matched licensed pros across 16 states):
+
+| Study & Interactive Report | Open CSV Dataset |
+|---|---|
+| [2026 Florida Contractor Inspection Failure Rates by Phase](https://uspipeline.ai/research/florida-contractor-inspection-failure-rates-2026/) | [`florida-contractor-inspection-failure-rates-2026.csv`](datasets/2026-empirical-studies/florida-contractor-inspection-failure-rates-2026.csv) |
+| [2026 U.S. Building Permit and Construction Duration Index](https://uspipeline.ai/research/us-building-permit-and-construction-duration-index-2026/) | [`us-building-permit-and-construction-duration-index-2026.csv`](datasets/2026-empirical-studies/us-building-permit-and-construction-duration-index-2026.csv) |
+| [2026 Architect and Engineer Plan Review Cycles Benchmark](https://uspipeline.ai/research/architect-engineer-plan-review-cycles-2026/) | [`architect-engineer-plan-review-cycles-2026.csv`](datasets/2026-empirical-studies/architect-engineer-plan-review-cycles-2026.csv) |
+| [2026 Building and Administrative Court Dockets Report](https://uspipeline.ai/research/building-and-administrative-court-dockets-2026/) | [`building-and-administrative-court-dockets-2026.csv`](datasets/2026-empirical-studies/building-and-administrative-court-dockets-2026.csv) |
+| [2026 Massachusetts Contractor Permit and Timeline Report](https://uspipeline.ai/research/massachusetts-boston-somerville-contractor-permit-report-2026/) | [`massachusetts-boston-somerville-contractor-permit-report-2026.csv`](datasets/2026-empirical-studies/massachusetts-boston-somerville-contractor-permit-report-2026.csv) |
+| [2026 California and Los Angeles Contractor Inspection Report](https://uspipeline.ai/research/california-los-angeles-contractor-inspection-report-2026/) | [`california-los-angeles-contractor-inspection-report-2026.csv`](datasets/2026-empirical-studies/california-los-angeles-contractor-inspection-report-2026.csv) |
+
+Live MCP Endpoint: `https://mcp.uspipeline.ai/mcp` | Markdown Negotiation: `Accept: text/markdown` on any `https://uspipeline.ai/research/` page.
+<!-- USP_2026_V4_STUDIES_END -->

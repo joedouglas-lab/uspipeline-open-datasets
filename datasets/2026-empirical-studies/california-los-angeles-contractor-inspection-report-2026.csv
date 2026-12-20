@@ -1,0 +1,11 @@
+state,construction_phase,total_inspections,passed_inspections,failed_inspections,fail_rate_pct
+CA,General / Other,3146,1089,277,8.8
+CA,Final / CO,1927,541,450,23.35
+CA,Framing / Structural,1078,244,161,14.94
+CA,Insulation / Drywall,941,287,104,11.05
+CA,Rough Plumbing,898,333,169,18.82
+CA,Foundation / Footing,668,210,106,15.87
+CA,Rough Electrical,461,136,105,22.78
+CA,Roofing,398,54,62,15.58
+CA,Rough General,329,114,92,27.96
+CA,Rough Mechanical / HVAC,213,53,44,20.66

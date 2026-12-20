@@ -1,0 +1,6 @@
+jurisdiction,state_code,review_rows,distinct_permits,avg_review_cycles,median_approval_days
+"New York City, NY",NY,75103,74100,1.0,6.0
+FL / Orange County (City of Orlando),FL,38000,38000,1.23,0.0
+"San Francisco, CA",CA,38000,35636,1.95,0.0
+"Seattle, WA",WA,38000,38000,2.77,23.0
+"Chicago, IL",IL,8188,8188,1.0,0.0

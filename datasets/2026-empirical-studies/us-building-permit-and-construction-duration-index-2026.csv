@@ -1,0 +1,17 @@
+state_code,state_name,linked_contractors,pros_with_review_days,avg_median_review_days,pros_with_build_days,avg_median_build_days,attributed_inspections,failed_inspections
+TX,Texas,41861,30466,53.3,22872,202.0,0,0
+NY,New York,29079,0,,0,,0,0
+FL,Florida,24409,24277,46.7,14640,170.1,21391,2977
+PA,Pennsylvania,20087,0,,0,,5456,2838
+CA,California,14413,10106,65.6,607,521.7,10059,1570
+MA,Massachusetts,12099,0,,5278,451.4,0,0
+WA,Washington,5400,2131,76.1,1629,337.8,0,0
+AZ,Arizona,5234,3478,0.1,3095,219.8,0,0
+IL,Illinois,4870,4870,13.5,0,,0,0
+RI,Rhode Island,4289,28,20.5,0,,0,0
+MO,Missouri,3376,3376,7.9,2762,150.4,0,0
+LA,Louisiana,925,807,37.7,0,,0,0
+OH,Ohio,871,380,31.5,287,107.8,0,0
+NC,North Carolina,101,92,50.5,48,170.6,0,0
+DC,District of Columbia,34,0,,0,,0,0
+TN,Tennessee,5,5,122.6,0,,0,0
