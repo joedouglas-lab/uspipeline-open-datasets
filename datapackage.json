@@ -3,7 +3,7 @@
   "name": "us-pipeline-construction-property-5professions-open-datasets-2026",
   "title": "US Pipeline.AI Municipal Construction, Florida 67-County Property & 5-Professions Open Datasets (2026)",
   "description": "Aggregated zero-PII empirical benchmarks computed directly from US Pipeline.AI's 45.3M+ public record database: 10,974,460 Florida parcels across 67 counties, 4,652,601 licensed professionals across 5 verticals in 22 states, and municipal building permit & code violation benchmarks.",
-  "version": "2026.12.11",
+  "version": "2026.12.23",
   "homepage": "https://uspipeline.ai/open-datasets/",
   "licenses": [
     {
@@ -40,6 +40,118 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Municipal building permit counts, P25/Median/P75 valuations, solar, EV, and ADU shares across major US cities."
+    },
+    {
+      "name": "florida-trade-inspection-and-build-duration-benchmarks-2026",
+      "path": "datasets/2026-wave43/florida-trade-inspection-and-build-duration-benchmarks-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Florida DBPR Trade Turnaround & Field Inspection Data (24,409 Audited Contractors)",
+      "homepage": "https://uspipeline.ai/research/florida-trade-inspection-and-build-duration-benchmarks-2026/"
+    },
+    {
+      "name": "florida-construction-inspection-phase-bottlenecks-2026",
+      "path": "datasets/2026-wave43/florida-construction-inspection-phase-bottlenecks-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Where Florida Building Inspections Stall Most Often: Final & CO Bottleneck Dataset",
+      "homepage": "https://uspipeline.ai/research/florida-construction-inspection-phase-bottlenecks-2026/"
+    },
+    {
+      "name": "greater-boston-cambridge-somerville-framingham-780-cmr-study-2026",
+      "path": "datasets/2026-wave43/greater-boston-cambridge-somerville-framingham-780-cmr-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Greater Boston 780 CMR Permit Valuation Spread: Cambridge, Somerville & Framingham",
+      "homepage": "https://uspipeline.ai/research/greater-boston-cambridge-somerville-framingham-780-cmr-study-2026/"
+    },
+    {
+      "name": "massachusetts-licensed-contractor-build-duration-study-2026",
+      "path": "datasets/2026-wave43/massachusetts-licensed-contractor-build-duration-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Massachusetts HIC, Building & Electrical Contractor Closeout Spans (12,099 Pros)",
+      "homepage": "https://uspipeline.ai/research/massachusetts-licensed-contractor-build-duration-study-2026/"
+    },
+    {
+      "name": "florida-massachusetts-pre-closing-open-permit-violation-risk-2026",
+      "path": "datasets/2026-wave43/florida-massachusetts-pre-closing-open-permit-violation-risk-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Pre-Closing Title Risk: Open Code Cases & Unclosed Permits Across FL & MA Parcels",
+      "homepage": "https://uspipeline.ai/research/florida-massachusetts-pre-closing-open-permit-violation-risk-2026/"
+    },
+    {
+      "name": "florida-vs-massachusetts-permitting-and-enforcement-index-2026",
+      "path": "datasets/2026-wave43/florida-vs-massachusetts-permitting-and-enforcement-index-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Florida (FBC) vs. Massachusetts (780 CMR): Side-by-Side Permitting & Enforcement Index",
+      "homepage": "https://uspipeline.ai/research/florida-vs-massachusetts-permitting-and-enforcement-index-2026/"
+    },
+    {
+      "name": "california-cslb-los-angeles-bay-area-permit-and-inspection-study-2026",
+      "path": "datasets/2026-wave43/california-cslb-los-angeles-bay-area-permit-and-inspection-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "California CSLB Contractor Timelines: Class B General vs. Class C-39 Roofing (300,401 Pros)",
+      "homepage": "https://uspipeline.ai/research/california-cslb-los-angeles-bay-area-permit-and-inspection-study-2026/"
+    },
+    {
+      "name": "texas-austin-dallas-san-antonio-contractor-and-permit-study-2026",
+      "path": "datasets/2026-wave43/texas-austin-dallas-san-antonio-contractor-and-permit-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Texas Metro Permit Velocity: 1.15 Million Permits Across Austin, Dallas & San Antonio",
+      "homepage": "https://uspipeline.ai/research/texas-austin-dallas-san-antonio-contractor-and-permit-study-2026/"
+    },
+    {
+      "name": "new-york-city-dob-permits-plan-reviews-and-violations-study-2026",
+      "path": "datasets/2026-wave43/new-york-city-dob-permits-plan-reviews-and-violations-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "NYC DOB Contractor Volume: $179 Billion Across 27,017 General Contractors & Master Plumbers",
+      "homepage": "https://uspipeline.ai/research/new-york-city-dob-permits-plan-reviews-and-violations-study-2026/"
+    },
+    {
+      "name": "pennsylvania-philadelphia-li-inspection-failure-and-code-study-2026",
+      "path": "datasets/2026-wave43/pennsylvania-philadelphia-li-inspection-failure-and-code-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Philadelphia L&I Inspection Failure Reality: Over 54% Fail Rate Across 15,000+ Field Checks",
+      "homepage": "https://uspipeline.ai/research/pennsylvania-philadelphia-li-inspection-failure-and-code-study-2026/"
+    },
+    {
+      "name": "illinois-chicago-dob-permits-inspections-and-code-study-2026",
+      "path": "datasets/2026-wave43/illinois-chicago-dob-permits-inspections-and-code-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Chicago DOB Permit Speed: 6.2-Day Roofing Reviews vs. 25.5-Day Qualifying-Party Queues",
+      "homepage": "https://uspipeline.ai/research/illinois-chicago-dob-permits-inspections-and-code-study-2026/"
+    },
+    {
+      "name": "washington-seattle-pacific-northwest-permit-benchmark-2026",
+      "path": "datasets/2026-wave43/washington-seattle-pacific-northwest-permit-benchmark-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Seattle SDCI Review Lag: 92.4 Days for Construction Contractors vs. 6.7 Days for Electrical",
+      "homepage": "https://uspipeline.ai/research/washington-seattle-pacific-northwest-permit-benchmark-2026/"
+    },
+    {
+      "name": "arizona-colorado-mountain-west-contractor-and-permit-study-2026",
+      "path": "datasets/2026-wave43/arizona-colorado-mountain-west-contractor-and-permit-study-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Arizona ROC & Mountain West Permit Throughput: $17.6 Billion Across 5,234 Active Pros",
+      "homepage": "https://uspipeline.ai/research/arizona-colorado-mountain-west-contractor-and-permit-study-2026/"
+    },
+    {
+      "name": "50-state-us-licensed-contractor-and-permitting-census-2026",
+      "path": "datasets/2026-wave43/50-state-us-licensed-contractor-and-permitting-census-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "50-State US Licensed Contractor & Building Permit Census (2026 Open Benchmark)",
+      "homepage": "https://uspipeline.ai/research/50-state-us-licensed-contractor-and-permitting-census-2026/"
     }
   ]
 }

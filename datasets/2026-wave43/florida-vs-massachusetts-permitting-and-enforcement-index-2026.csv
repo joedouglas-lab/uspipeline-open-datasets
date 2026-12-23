@@ -1,0 +1,8 @@
+Metric / Dimension,Florida (FBC / DBPR),Massachusetts (780 CMR / OPSI & ISD)
+Cross-Matched Audited Contractors (v4),"24,409","12,099"
+Logged Field Inspections Attributed,"21,391",0 (municipal ISD feeds)
+Logged Failed Field Inspections,"2,977",0
+Mean Municipal Plan-Review Span (Days),46.7,n/a
+Mean Issuance-to-Completion Build Span (Days),170.1,451.4
+Primary Governing Building & Trade Statutes,"FBC 8th Ed., F.S. Ch. 489 & Ch. 162","780 CMR, M.G.L. c. 142A & 105 CMR 410"
+Empirical Municipal Permit Benchmark Cohorts,73 city-class cohorts,"Cambridge, Somerville, Framingham & Boston ISD"

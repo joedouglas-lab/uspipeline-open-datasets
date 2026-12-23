@@ -1,0 +1,52 @@
+State,State Name,Indexed Contractor Licenses,Permit-Matched Contractors,Cross-Matched Permits,Field Inspections,Mean Review (Days),Mean Build (Days)
+CT,Connecticut,"497,657",0,0,0,n/a,n/a
+CA,California,"300,401","16,134","167,773","16,588",65.6,412.1
+TX,Texas,"282,600","41,861","1,159,014",0,53.3,202.0
+NY,New York,"279,144","29,079","963,581",0,n/a,n/a
+MN,Minnesota,"261,514",0,0,0,n/a,n/a
+WA,Washington,"194,209","5,400","280,827",0,76.1,337.8
+FL,Florida,"155,518","24,410","774,970","29,937",46.7,170.2
+CO,Colorado,"146,343",0,0,0,n/a,n/a
+OR,Oregon,"141,920",0,0,0,n/a,n/a
+ID,Idaho,"105,691",0,0,0,n/a,n/a
+PA,Pennsylvania,"91,034","20,087","562,780","16,912",n/a,n/a
+MA,Massachusetts,"73,490","12,099","103,567",0,n/a,451.4
+IL,Illinois,"62,851","4,870","106,322",0,13.5,n/a
+AZ,Arizona,"35,131","5,234","36,717",0,0.1,219.8
+UT,Utah,"34,316",0,0,0,n/a,n/a
+DE,Delaware,"33,571",0,0,0,n/a,n/a
+MD,Maryland,"23,696",0,0,0,n/a,n/a
+DC,District of Columbia,"20,766",34,203,0,n/a,n/a
+WV,West Virginia,"17,803",0,0,0,n/a,n/a
+AK,Alaska,"15,400",0,0,0,n/a,n/a
+OH,Ohio,"15,089",871,"38,077",0,31.5,107.8
+MS,Mississippi,"13,459",0,0,0,n/a,n/a
+MO,Missouri,"11,563","3,376","152,873",0,7.9,150.4
+RI,Rhode Island,"9,373","4,289","51,232",0,20.5,n/a
+NJ,New Jersey,"4,749",0,0,0,n/a,n/a
+KY,Kentucky,"3,518",0,0,0,n/a,n/a
+LA,Louisiana,"2,672",925,"29,084",0,37.7,n/a
+NC,North Carolina,"1,284",101,"3,215",0,50.5,170.6
+GA,Georgia,"1,169",0,0,0,n/a,n/a
+VA,Virginia,"1,159",0,0,0,n/a,n/a
+NH,New Hampshire,"1,068",0,0,0,n/a,n/a
+ME,Maine,"1,009",0,0,0,n/a,n/a
+MI,Michigan,753,0,0,0,n/a,n/a
+SC,South Carolina,734,0,0,0,n/a,n/a
+TN,Tennessee,633,5,13,0,122.6,n/a
+VT,Vermont,499,0,0,0,n/a,n/a
+IN,Indiana,496,0,0,0,n/a,n/a
+WI,Wisconsin,488,0,0,0,n/a,n/a
+AL,Alabama,394,0,0,0,n/a,n/a
+NV,Nevada,382,0,0,0,n/a,n/a
+MT,Montana,364,0,0,0,n/a,n/a
+KS,Kansas,260,0,0,0,n/a,n/a
+OK,Oklahoma,254,0,0,0,n/a,n/a
+AR,Arkansas,221,0,0,0,n/a,n/a
+IA,Iowa,167,0,0,0,n/a,n/a
+NE,Nebraska,149,0,0,0,n/a,n/a
+SD,South Dakota,93,0,0,0,n/a,n/a
+NM,New Mexico,87,0,0,0,n/a,n/a
+WY,Wyoming,83,0,0,0,n/a,n/a
+HI,Hawaii,69,0,0,0,n/a,n/a
+ND,North Dakota,40,0,0,0,n/a,n/a
